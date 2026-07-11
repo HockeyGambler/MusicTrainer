@@ -7,7 +7,7 @@
   clients pick up the new version instead of serving a stale cache.
 */
 
-const CACHE_NAME = 'practice-trainer-v3';
+const CACHE_NAME = 'practice-trainer-v4';
 
 // Everything needed to load and use the app with no network.
 // Paths are relative so this works both at the repo root and under a
