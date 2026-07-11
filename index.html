@@ -10097,5 +10097,43 @@ const SaxSynth = (() => {
     });
   }
 </script>
+
+<!-- ============================================================
+     TAP-TO-ADVANCE (touch parity for the Space-bar shortcut)
+     Tapping anywhere in the open space of the active trainer — the
+     staff, the card, the blank area around them — now does exactly
+     what pressing Space does in that trainer: reveal if a card is
+     showing but not yet revealed, otherwise advance/randomize. This
+     is done by dispatching a real Space keydown on document, so it
+     runs through each trainer's own existing keyboard-shortcut
+     handler untouched rather than duplicating any logic.
+     Taps on anything actually interactive (buttons, links, form
+     controls, labels, <details>/<summary>) are left alone so they
+     keep doing their own thing instead of also triggering Space.
+============================================================= -->
+<script>
+  (function () {
+    const INTERACTIVE_SELECTOR =
+      'button, a, input, select, textarea, label, summary, option, ' +
+      '[role="button"], [contenteditable="true"], .bpm-stepper';
+
+    function wireTapToAdvance(rootId) {
+      const root = document.getElementById(rootId);
+      if (!root) return;
+      root.addEventListener('click', (e) => {
+        if (root.classList.contains('trainer-app--hidden')) return;
+        if (e.target.closest(INTERACTIVE_SELECTOR)) return;
+        document.dispatchEvent(new KeyboardEvent('keydown', {
+          key: ' ',
+          code: 'Space',
+          bubbles: true
+        }));
+      });
+    }
+
+    ['scaleTrainerApp', 'chordTrainerApp', 'intervalTrainerApp', 'twoFiveOneApp']
+      .forEach(wireTapToAdvance);
+  })();
+</script>
 </body>
 </html>
