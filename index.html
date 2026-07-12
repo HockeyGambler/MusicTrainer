@@ -3,17 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Practice Trainer</title>
+<title>The Shed</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20100%20100%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322252c%22/%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2316181d%22/%3E%20%3C/linearGradient%3E%20%3ClinearGradient%20id%3D%22gold%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e0ab55%22/%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b9832f%22/%3E%20%3C/linearGradient%3E%20%3C/defs%3E%20%3C%21--%20app-icon%20background%20--%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22url%28%23bg%29%22/%3E%20%3Crect%20x%3D%221.5%22%20y%3D%221.5%22%20width%3D%2297%22%20height%3D%2297%22%20rx%3D%2220.5%22%20fill%3D%22none%22%20stroke%3D%22%2333373f%22%20stroke-width%3D%221%22/%3E%20%3C%21--%20shed%20silhouette%20--%3E%20%3Cpolygon%20points%3D%2250%2C21%2083%2C47%2017%2C47%22%20fill%3D%22url%28%23gold%29%22/%3E%20%3Crect%20x%3D%2225%22%20y%3D%2247%22%20width%3D%2250%22%20height%3D%2233%22%20rx%3D%223%22%20fill%3D%22url%28%23gold%29%22/%3E%20%3C%21--%20door%20cut-out%20%28negative%20space%20showing%20background%20through%29%20--%3E%20%3Cpath%20d%3D%22M%2043%2080%20L%2043%2061%20A%207%207%200%200%201%2057%2061%20L%2057%2080%20Z%22%20fill%3D%22%2316181d%22/%3E%20%3C%21--%20window%20cut-out%20--%3E%20%3Crect%20x%3D%2230%22%20y%3D%2254%22%20width%3D%229%22%20height%3D%229%22%20rx%3D%221.5%22%20fill%3D%22%2316181d%22/%3E%20%3Crect%20x%3D%2261%22%20y%3D%2254%22%20width%3D%229%22%20height%3D%229%22%20rx%3D%221.5%22%20fill%3D%22%2316181d%22/%3E%20%3C%21--%20music%20note%20%22smoke%22%20rising%20from%20the%20shed%20--%3E%20%3Cg%20fill%3D%22url%28%23gold%29%22%3E%20%3Ccircle%20cx%3D%2270%22%20cy%3D%2232%22%20r%3D%225.2%22/%3E%20%3Crect%20x%3D%2274.2%22%20y%3D%2210%22%20width%3D%222.6%22%20height%3D%2223%22%20rx%3D%221.3%22/%3E%20%3Cpath%20d%3D%22M%2076.8%2010%20C%2084%2012%2085%2018%2076.8%2020%20Z%22/%3E%20%3C/g%3E%20%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEfUlEQVRYhbWXW2gcVRjHf2euuzu7SWzXtE0Tc2mzkbRBqsQbVlrxWlqK6Ivtg7S1KAhSBPtq9FXwAr6IRUEaEHzwQVCo4u1RG1GpVdMk9LKtml402evsnDPHh022SbOZTdP0D8Msc775f5f5zv/bI5iDTCaT1nbidVNYj6F1G+gYKwFBAYysVsGHyYT15sjISHB1aQY9vQN7bNc5ogIZV0quiN9rYdk2hmmeC4qFhycm/hitBdDTO7DHceyjvu+LaIobhxACx3FzBd/fcm7sxLiRyWTStusc8f2yAM1KXp232ry0q5XH72yqPdM6JKiUU4mYcwwwrdBMvKaDIK71ymfb7JmsaxZs709xcarC8bESAEprDBX2bMwMvGCZhnjCrwQNqJYHrTV+xWfyUom/r/hUq1CFDCo4Mfd5KwzDdSwz+7hrAFDyw/oBqJCLU5I3Ps2R9+c70VqjQ91tATG9jAjaVzsM7W3HNgWvDmc5PekvsFE6JO+H5BYLUOukcd2egXsyHu8c7KBjlcnaZoO3n2tna3+ytt7V6rJjcBWpmIGSKpLL0hqW2oBCwFP3N/Ps9hYMoQhmyC0DDj+ZZsMam89Gcrx1oA3XFly45PDNz/8uyq81WFe3TTRScYOXd61mS08MJRX18tp9t8emDpvALxL4ELdCfjpdieDXWDP3SHS12hze3UJrs4kMondMZ1ownS8zlQ/44pcKJ7P1v/8srKr/xSN44HaXgw+lcG1NECxNohOuhW2ZBFpGctcCqAdTwNP3xtm5xQUkDRKvi/0PxuhOCz76voRcpBAWdbqwxRO8+EiMjWsMpLwxkdqaMei4Jc67x8pczl8ThdaIDX0D2i+X5z13LIFlVn8P7e1ic1diWc5PnC4wNHwGAKmgIucn6sZi9StQCTSz6jy4cXnOq+96FMsRTag1VqNNKJXktzMFPvjyH7TWPLOtlcHeFON/lRj+9iIC2LutlZ51MX4YzfHxd5MIITjwyBr6O71Ibs1sE0YokZSKU+dLHB/NAXBHt0dfm8uh98aZLlbV4MfRHMOvZPj9bIGRU3kAtvY3kVkfa6hyDaVYSYnB1TKahIyfL9acA0wVJGPZAuYcO4MQJRtvW6uqAlEVkGzbnGBTRycAq1MWf14oL7CrSMnOwSbu66v2TLrJRspGOqCxGimxVGqGcLZYISpc2FgqDBGEc+wUUkVzs5RZIOuUUamFk0ApVde2UQQNp2G9cRqqhRUIVVjXNop7ZhpGo+zLmijVglpiBcKw8ZS1tKCg0d5iBu9/naN37fwIposhfW3zYz95zid7eb5sT0yq6CbUFMWGzMCvxUJ+QN+Mv8UN4HnJCdNLtpi2be9QNzh0rhe246AFRwVgdvduOlUuFrvDOtvrZiHhJQtBeeo2A1D5/6YeTSQSOUMIVvp0VO/yPE+rir8vm81eqZ0F0+vXZ5oSLV/JQHb4fummZO3YDpbjFlTF33f27NgnMOd0XMVddnvn9CHbdvaHWrULTbIe0XVDUDKEeUGq4PMwKA5ls9krs0v/A7TEPi+H/8m6AAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<script>
+  // Applied synchronously, before any CSS paints, so switching themes
+  // doesn't show a flash of the wrong one on reload.
+  (function() {
+    try {
+      var saved = localStorage.getItem('jt-theme');
+      if (saved === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (e) { /* localStorage unavailable (e.g. private mode) — default to dark */ }
+  })();
+</script>
 
-<!-- PWA: manifest + icons + theme color -->
+<!-- PWA: manifest + install metadata (favicon/apple-touch-icon above
+     are unchanged — this just adds what's needed to install). -->
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#16181d">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Practice Trainer">
+<meta name="apple-mobile-web-app-title" content="The Shed">
 <meta name="mobile-web-app-capable" content="yes">
 
 <script src="https://cdn.jsdelivr.net/npm/vexflow@4.2.2/build/cjs/vexflow.js"></script>
@@ -43,6 +56,8 @@
     --jt-red: #c94040;
     --jt-red-bg: #c940401a;
     --jt-red-dim: #7a1f1f;
+    --jt-green-text: #6fcf8f;
+    --jt-red-text: #e08585;
 
     /* Spacing scale */
     --jt-space-1: 4px;
@@ -75,6 +90,38 @@
     --jt-font-lg: 1.3rem;
     --jt-font-xl: 1.6rem;
     --jt-font-display: 2rem;
+  }
+
+  /* =========================================================
+     LIGHT THEME — warm parchment/cream palette, same brass-gold
+     accent. Overrides only the color + shadow tokens above; every
+     mini-app already points its own local --bg/--text/--gold/etc.
+     at these --jt-* tokens, so this one block re-themes everything
+     without touching per-app CSS.
+  ========================================================= */
+  html[data-theme="light"] {
+    --jt-bg: #faf6ee;
+    --jt-surface: #f4eede;
+    --jt-surface2: #ece3cd;
+    --jt-border: #ddd0b0;
+    --jt-ink: #2a2418;
+    --jt-text: #2a2418;
+    --jt-muted: #8a8170;
+    --jt-gold: #b3792a;
+    --jt-gold-dim: #8a5c1e;
+    --jt-gold-bg: #b3792a1f;
+    --jt-green: #1f8f4e;
+    --jt-green-bg: #1f8f4e1a;
+    --jt-green-dim: #145c33;
+    --jt-red: #b3352f;
+    --jt-red-bg: #b3352f1a;
+    --jt-red-dim: #7a221e;
+    --jt-green-text: #1a7a43;
+    --jt-red-text: #b3352f;
+
+    --jt-shadow-sm: 0 1px 2px rgba(30,25,15,.12);
+    --jt-shadow-md: 0 4px 12px rgba(30,25,15,.14);
+    --jt-shadow-lg: 0 10px 30px rgba(30,25,15,.18);
   }
 
   html, body {
@@ -192,6 +239,109 @@
   }
 
   /* =========================================================
+     Theme toggle — pill switch pinned to the top-right corner of
+     the shell (not the centered 900px bar), so it stays clear of
+     the tab row regardless of how many tabs are added later.
+  ========================================================= */
+  .theme-toggle, .theme-toggle * {
+    box-sizing: border-box;
+  }
+
+  .theme-toggle {
+    position: absolute;
+    top: 50%;
+    right: var(--jt-space-4);
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    z-index: 1;
+  }
+
+  .theme-toggle__track {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 56px;
+    height: 30px;
+    padding: 0 6px;
+    border-radius: var(--jt-radius-pill);
+    background: var(--jt-surface2);
+    border: 1px solid var(--jt-border);
+    box-shadow: inset 0 1px 3px rgba(0,0,0,.3);
+    transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+
+  html[data-theme="light"] .theme-toggle__track {
+    box-shadow: inset 0 1px 3px rgba(30,25,15,.14);
+  }
+
+  .theme-toggle__icon {
+    position: relative;
+    z-index: 1;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--jt-muted);
+    transition: color .2s ease;
+  }
+
+  .theme-toggle__icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Dark mode (default): moon is the active/highlighted icon. */
+  .theme-toggle__icon--moon { color: var(--jt-gold); }
+
+  /* Light mode: sun becomes the active/highlighted icon instead. */
+  html[data-theme="light"] .theme-toggle__icon--moon { color: var(--jt-muted); }
+  html[data-theme="light"] .theme-toggle__icon--sun { color: var(--jt-gold); }
+
+  .theme-toggle__thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--jt-gold);
+    box-shadow: 0 2px 6px rgba(0,0,0,.4), 0 0 0 1px var(--jt-gold-dim);
+    transition: transform .25s cubic-bezier(.4,0,.2,1), background-color .2s ease, box-shadow .2s ease;
+  }
+
+  html[data-theme="light"] .theme-toggle__thumb {
+    transform: translateX(28px);
+    box-shadow: 0 2px 6px rgba(30,25,15,.25), 0 0 0 1px var(--jt-gold-dim);
+  }
+
+  .theme-toggle:hover .theme-toggle__track {
+    border-color: var(--jt-gold-dim);
+  }
+
+  .theme-toggle:focus-visible .theme-toggle__track {
+    outline: none;
+    border-color: var(--jt-gold);
+    box-shadow: 0 0 0 3px var(--jt-gold-bg);
+  }
+
+  @media (max-width: 860px) {
+    .theme-toggle {
+      position: static;
+      transform: none;
+      display: flex;
+      justify-content: center;
+      margin: 4px auto 0;
+    }
+  }
+
+  /* =========================================================
      Generic native-control reset — checkboxes, selects, and
      number inputs across all 4 modes, applied once via attribute
      selectors so no per-mode markup changes are needed.
@@ -203,6 +353,9 @@
   input[type="number"] {
     font-family: inherit;
     color-scheme: dark;
+  }
+  html[data-theme="light"] input[type="number"] {
+    color-scheme: light;
   }
 
   input[type="number"]::-webkit-outer-spin-button,
@@ -218,6 +371,9 @@
   select {
     font-family: inherit;
     color-scheme: dark;
+  }
+  html[data-theme="light"] select {
+    color-scheme: light;
   }
 
   input[type="checkbox"]:focus-visible,
@@ -304,6 +460,7 @@
     --brass: var(--jt-gold);
     --brass-dim: var(--jt-gold-dim);
     --paper: var(--jt-text);
+    --sheet-paper: #ddd9d0;
     --ink: var(--jt-ink);
     --slate: var(--jt-muted);
     --line: var(--jt-border);
@@ -934,7 +1091,7 @@
 
   #scaleTrainerApp .staff-wrap {
     width: 100%;
-    background: var(--paper);
+    background: var(--sheet-paper);
     border-radius: var(--jt-radius-md);
     padding: var(--jt-space-4) var(--jt-space-2) var(--jt-space-3);
     margin-top: var(--jt-space-1);
@@ -1025,16 +1182,16 @@
   #scaleTrainerApp .assess-got {
     background: rgba(96, 181, 122, 0.14);
     border: 1.5px solid rgba(96, 181, 122, 0.5);
-    color: #6fcf8f;
+    color: var(--jt-green-text);
   }
-  #scaleTrainerApp .assess-got:hover:not(:disabled) { border-color: #6fcf8f; background: rgba(96, 181, 122, 0.2); }
+  #scaleTrainerApp .assess-got:hover:not(:disabled) { border-color: var(--jt-green-text); background: rgba(96, 181, 122, 0.2); }
 
   #scaleTrainerApp .assess-missed {
     background: rgba(214, 95, 95, 0.12);
     border: 1.5px solid rgba(214, 95, 95, 0.45);
-    color: #e08585;
+    color: var(--jt-red-text);
   }
-  #scaleTrainerApp .assess-missed:hover:not(:disabled) { border-color: #e08585; background: rgba(214, 95, 95, 0.18); }
+  #scaleTrainerApp .assess-missed:hover:not(:disabled) { border-color: var(--jt-red-text); background: rgba(214, 95, 95, 0.18); }
 
   #scaleTrainerApp .assess-btn:disabled {
     opacity: 0.4;
@@ -1218,7 +1375,7 @@
     cursor: default;
   }
   #scaleTrainerApp .play-btn.playing {
-    color: #e08585;
+    color: var(--jt-red-text);
     border-color: rgba(214, 95, 95, 0.5);
     background: rgba(214, 95, 95, 0.08);
   }
@@ -1289,15 +1446,39 @@
   }
 
   /* Toggling between Practice and Auto-Cycle: swap which set of
-     elements is visible via a single class on the app root. */
+     elements is visible via a single class on the app root
+     (mode-autocycle; plain Practice mode has neither). */
   #scaleTrainerApp.mode-autocycle .practice-only { display: none !important; }
   #scaleTrainerApp:not(.mode-autocycle) .autocycle-only { display: none !important; }
+
+  /* Auto-Cycle's Pattern dropdown covers two engines (see
+     AUTO_CYCLE_PATTERNS): scale-length-adaptive algorithmic patterns
+     (Broken Thirds/etc) and fixed degree-token shapes (enclosures,
+     arpeggio-up-scale-down, etc). Full Range and "Random pattern per
+     card" only make sense for the algorithmic family — Full Range's
+     ladder-building logic is written in terms of applyPattern() over
+     card.notes, and randomizing a specific degree-token shape you
+     picked on purpose into an unrelated one defeats the point of
+     picking it. Rather than hide these with a mode class, they're
+     dynamically disabled (see updateAutoCycleOptionAvailability())
+     based on whichever pattern is currently selected, so they still
+     work normally in Practice mode and in Auto-Cycle whenever an
+     algorithmic pattern is chosen there too. */
+  #scaleTrainerApp .option-label.is-disabled {
+    opacity: .4;
+    pointer-events: none;
+  }
 
   /* ---- Auto-Cycle panel ---- */
   #scaleTrainerApp .autocycle-setup-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: var(--jt-space-4) var(--jt-space-5);
+  }
+  @media (max-width: 700px) {
+    #scaleTrainerApp .autocycle-setup-row {
+      grid-template-columns: 1fr;
+    }
   }
   #scaleTrainerApp .autocycle-setup-row label {
     display: flex;
@@ -1372,6 +1553,165 @@
   #scaleTrainerApp .autocycle-controls {
     display: flex;
     gap: var(--jt-space-3);
+  }
+
+  /* ---- Progress dashboard (Layer 2) ---- */
+  #scaleTrainerApp .progress-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 200;
+    padding: var(--jt-space-5);
+    overflow-y: auto;
+  }
+  #scaleTrainerApp .progress-modal-overlay.is-open {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  #scaleTrainerApp .progress-modal {
+    background: var(--bg-raised);
+    border: 1px solid var(--line);
+    border-radius: var(--jt-radius-lg);
+    box-shadow: var(--jt-shadow-lg);
+    padding: var(--jt-space-6);
+    max-width: 720px;
+    width: 100%;
+    margin-top: var(--jt-space-6);
+  }
+  #scaleTrainerApp .progress-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--jt-space-5);
+  }
+  #scaleTrainerApp .progress-modal-header h2 {
+    margin: 0;
+    color: var(--paper);
+    font-size: var(--jt-font-xl);
+  }
+  #scaleTrainerApp .progress-modal-close {
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--slate);
+    border-radius: var(--jt-radius-sm);
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    font-size: 1rem;
+    line-height: 1;
+  }
+  #scaleTrainerApp .progress-modal-close:hover {
+    color: var(--paper);
+    border-color: var(--brass);
+  }
+  #scaleTrainerApp .progress-summary-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--jt-space-3);
+    margin-bottom: var(--jt-space-4);
+  }
+  #scaleTrainerApp .progress-stat-cell {
+    flex: 1 1 120px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--jt-radius-md);
+    padding: var(--jt-space-3);
+    text-align: center;
+  }
+  #scaleTrainerApp .progress-stat-value {
+    font-size: var(--jt-font-xl);
+    font-weight: 800;
+    color: var(--brass);
+  }
+  #scaleTrainerApp .progress-stat-label {
+    font-size: var(--jt-font-xs);
+    color: var(--slate);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 2px;
+  }
+  #scaleTrainerApp .progress-trend {
+    font-size: var(--jt-font-sm);
+    color: var(--slate);
+    margin-bottom: var(--jt-space-5);
+    text-align: center;
+  }
+  #scaleTrainerApp .progress-trend strong {
+    color: var(--paper);
+  }
+  #scaleTrainerApp .progress-heatmap-scroll {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--jt-radius-md);
+  }
+  #scaleTrainerApp table.progress-heatmap {
+    border-collapse: collapse;
+    font-size: var(--jt-font-xs);
+    white-space: nowrap;
+  }
+  #scaleTrainerApp table.progress-heatmap th,
+  #scaleTrainerApp table.progress-heatmap td {
+    padding: 0;
+    text-align: center;
+  }
+  #scaleTrainerApp table.progress-heatmap th {
+    color: var(--slate);
+    font-weight: 600;
+    padding: 4px 6px;
+  }
+  #scaleTrainerApp table.progress-heatmap th.progress-row-label {
+    text-align: left;
+    color: var(--paper);
+    position: sticky;
+    left: 0;
+    background: var(--bg-raised);
+    padding-right: var(--jt-space-3);
+  }
+  #scaleTrainerApp table.progress-heatmap td {
+    width: 26px;
+    height: 20px;
+  }
+  #scaleTrainerApp table.progress-heatmap td .cell-fill {
+    width: 100%;
+    height: 100%;
+    border-radius: 3px;
+    display: block;
+  }
+  #scaleTrainerApp .progress-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--jt-space-4);
+    font-size: var(--jt-font-xs);
+    color: var(--slate);
+    margin-top: var(--jt-space-3);
+  }
+  #scaleTrainerApp .progress-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  #scaleTrainerApp .legend-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+  #scaleTrainerApp .legend-never { background: var(--line); }
+  #scaleTrainerApp .legend-low   { background: var(--jt-red); }
+  #scaleTrainerApp .legend-mid   { background: var(--jt-gold); }
+  #scaleTrainerApp .legend-high  { background: var(--jt-green); }
+  #scaleTrainerApp .progress-reset-row {
+    margin-top: var(--jt-space-6);
+    padding-top: var(--jt-space-4);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: flex-end;
+  }
+  #scaleTrainerApp .progress-reset-row .btn-ghost.is-armed {
+    color: var(--jt-red);
+    border-color: var(--jt-red);
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1916,15 +2256,15 @@
 #chordTrainerApp .btn-gotit {
   background: rgba(96, 181, 122, 0.14);
   border: 1.5px solid rgba(96, 181, 122, 0.5);
-  color: #6fcf8f;
+  color: var(--jt-green-text);
 }
-#chordTrainerApp .btn-gotit:hover { border-color: #6fcf8f; background: rgba(96, 181, 122, 0.2); }
+#chordTrainerApp .btn-gotit:hover { border-color: var(--jt-green-text); background: rgba(96, 181, 122, 0.2); }
 #chordTrainerApp .btn-missed {
   background: rgba(214, 95, 95, 0.12);
   border: 1.5px solid rgba(214, 95, 95, 0.45);
-  color: #e08585;
+  color: var(--jt-red-text);
 }
-#chordTrainerApp .btn-missed:hover { border-color: #e08585; background: rgba(214, 95, 95, 0.18); }
+#chordTrainerApp .btn-missed:hover { border-color: var(--jt-red-text); background: rgba(214, 95, 95, 0.18); }
 
 /* ── Answer block ── */
 #chordTrainerApp #answer { margin-top: var(--jt-space-5); }
@@ -2071,7 +2411,7 @@
 #chordTrainerApp .btn-play-chord:hover:not(:disabled) { background: rgba(212, 162, 83, 0.12); border-color: var(--gold); }
 #chordTrainerApp .btn-play-chord:disabled { opacity: 0.45; cursor: default; }
 #chordTrainerApp .btn-play-chord.playing {
-  color: #e08585;
+  color: var(--jt-red-text);
   border-color: rgba(214, 95, 95, 0.5);
   background: rgba(214, 95, 95, 0.08);
 }
@@ -2098,7 +2438,7 @@
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 #chordTrainerApp .btn-listen-play:hover { background: var(--gold); color: #1a0f00; }
-#chordTrainerApp .btn-listen-play.playing { color: #e08585; border-color: rgba(214, 95, 95, 0.5); background: rgba(214, 95, 95, 0.08); }
+#chordTrainerApp .btn-listen-play.playing { color: var(--jt-red-text); border-color: rgba(214, 95, 95, 0.5); background: rgba(214, 95, 95, 0.08); }
 #chordTrainerApp .listen-choices {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -2119,8 +2459,8 @@
   text-align: center;
 }
 #chordTrainerApp .listen-choice-btn:hover:not(:disabled) { border-color: var(--gold-dim); background: var(--gold-bg); transform: translateY(-1px); }
-#chordTrainerApp .listen-choice-btn.correct-ans { background: rgba(96, 181, 122, 0.14); border-color: rgba(96, 181, 122, 0.5); color: #6fcf8f; }
-#chordTrainerApp .listen-choice-btn.wrong-ans { background: rgba(214, 95, 95, 0.12); border-color: rgba(214, 95, 95, 0.45); color: #e08585; }
+#chordTrainerApp .listen-choice-btn.correct-ans { background: rgba(96, 181, 122, 0.14); border-color: rgba(96, 181, 122, 0.5); color: var(--jt-green-text); }
+#chordTrainerApp .listen-choice-btn.wrong-ans { background: rgba(214, 95, 95, 0.12); border-color: rgba(214, 95, 95, 0.45); color: var(--jt-red-text); }
 #chordTrainerApp .listen-choice-btn:disabled { cursor: default; }
 #chordTrainerApp .listen-hint {
   text-align: center;
@@ -2788,18 +3128,18 @@
 }
 #intervalTrainerApp .btn-gotit {
   background: rgba(96, 181, 122, 0.14);
-  color: #6fcf8f;
+  color: var(--jt-green-text);
   border: 1.5px solid rgba(96, 181, 122, 0.5);
   flex: 1;
 }
-#intervalTrainerApp .btn-gotit:hover { border-color: #6fcf8f; background: rgba(96, 181, 122, 0.2); }
+#intervalTrainerApp .btn-gotit:hover { border-color: var(--jt-green-text); background: rgba(96, 181, 122, 0.2); }
 #intervalTrainerApp .btn-missed {
   background: rgba(214, 95, 95, 0.12);
-  color: #e08585;
+  color: var(--jt-red-text);
   border: 1.5px solid rgba(214, 95, 95, 0.45);
   flex: 1;
 }
-#intervalTrainerApp .btn-missed:hover { border-color: #e08585; background: rgba(214, 95, 95, 0.18); }
+#intervalTrainerApp .btn-missed:hover { border-color: var(--jt-red-text); background: rgba(214, 95, 95, 0.18); }
 #intervalTrainerApp #it-assess-hint {
   text-align: center;
   font-style: italic;
@@ -2965,7 +3305,7 @@
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 #intervalTrainerApp .btn-listen-play:hover { background: var(--gold); color: #1a0f00; }
-#intervalTrainerApp .btn-listen-play.playing { color: #e08585; border-color: rgba(214, 95, 95, 0.5); background: rgba(214, 95, 95, 0.08); }
+#intervalTrainerApp .btn-listen-play.playing { color: var(--jt-red-text); border-color: rgba(214, 95, 95, 0.5); background: rgba(214, 95, 95, 0.08); }
 #intervalTrainerApp .listen-choices {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2986,8 +3326,8 @@
   text-align: center;
 }
 #intervalTrainerApp .listen-choice-btn:hover:not(:disabled) { border-color: var(--gold-dim); background: var(--gold-bg); transform: translateY(-1px); }
-#intervalTrainerApp .listen-choice-btn.correct-ans { background: rgba(96, 181, 122, 0.14); border-color: rgba(96, 181, 122, 0.5); color: #6fcf8f; }
-#intervalTrainerApp .listen-choice-btn.wrong-ans { background: rgba(214, 95, 95, 0.12); border-color: rgba(214, 95, 95, 0.45); color: #e08585; }
+#intervalTrainerApp .listen-choice-btn.correct-ans { background: rgba(96, 181, 122, 0.14); border-color: rgba(96, 181, 122, 0.5); color: var(--jt-green-text); }
+#intervalTrainerApp .listen-choice-btn.wrong-ans { background: rgba(214, 95, 95, 0.12); border-color: rgba(214, 95, 95, 0.45); color: var(--jt-red-text); }
 #intervalTrainerApp .listen-choice-btn:disabled { cursor: default; }
 #intervalTrainerApp .listen-hint {
   text-align: center;
@@ -3431,6 +3771,16 @@
   font-size: 1.6rem;
   margin: 0 var(--jt-space-1);
 }
+/* Blues (12 chords) / Rhythm Changes (8 chords) at the full 2.6rem size
+   would tower across many wrapped lines — scale it down so a long chart
+   reads as a compact block instead. */
+#twoFiveOneApp #tfi-progression.is-long {
+  font-size: 1.7rem;
+  gap: var(--jt-space-1) var(--jt-space-2);
+}
+#twoFiveOneApp #tfi-progression.is-long .arr {
+  font-size: 1.1rem;
+}
 
 /* ── Play chords button — same outlined-gold pill as Scale Trainer's
    .play-btn, instead of a flat surface-colored rectangle. ── */
@@ -3511,15 +3861,15 @@
 #twoFiveOneApp .btn-gotit {
   background: rgba(96, 181, 122, 0.14);
   border: 1.5px solid rgba(96, 181, 122, 0.5);
-  color: #6fcf8f;
+  color: var(--jt-green-text);
 }
-#twoFiveOneApp .btn-gotit:hover { border-color: #6fcf8f; background: rgba(96, 181, 122, 0.2); }
+#twoFiveOneApp .btn-gotit:hover { border-color: var(--jt-green-text); background: rgba(96, 181, 122, 0.2); }
 #twoFiveOneApp .btn-missed {
   background: rgba(214, 95, 95, 0.12);
   border: 1.5px solid rgba(214, 95, 95, 0.45);
-  color: #e08585;
+  color: var(--jt-red-text);
 }
-#twoFiveOneApp .btn-missed:hover { border-color: #e08585; background: rgba(214, 95, 95, 0.18); }
+#twoFiveOneApp .btn-missed:hover { border-color: var(--jt-red-text); background: rgba(214, 95, 95, 0.18); }
 #twoFiveOneApp .assess-hint {
   font-size: var(--jt-font-sm);
   color: var(--muted);
@@ -3683,6 +4033,139 @@
 </style>
 
 <!-- ============================================================
+     CHARTS (chord-changes reference viewer) — scoped styles.
+     Reuses the same design tokens/patterns as the other three
+     panels (.app-header / .card / .sect-header / .key-grid pill
+     selectors) so it looks native to the app.
+============================================================= -->
+<style>
+#chartsApp {
+  --bg: var(--jt-bg);
+  --surface: var(--jt-surface);
+  --border: var(--jt-border);
+  --gold: var(--jt-gold);
+  --gold-dim: var(--jt-gold-dim);
+  --text: var(--jt-text);
+  --muted: var(--jt-muted);
+}
+#chartsApp * { box-sizing: border-box; }
+#chartsApp {
+  margin: 0 auto;
+  padding: var(--jt-space-7) var(--jt-space-5) var(--jt-space-7);
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  max-width: 1200px;
+}
+#chartsApp .app-header {
+  text-align: center;
+  margin-bottom: var(--jt-space-7);
+}
+#chartsApp .app-header h1 {
+  font-size: var(--jt-font-display);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--text);
+  margin: 0;
+}
+#chartsApp .app-header p {
+  font-size: var(--jt-font-base);
+  color: var(--muted);
+  line-height: 1.5;
+  margin: var(--jt-space-2) 0 0;
+}
+#chartsApp .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--jt-radius-lg);
+  box-shadow: var(--jt-shadow-md);
+  padding: var(--jt-space-5) var(--jt-space-6);
+  margin-bottom: var(--jt-space-5);
+}
+#chartsApp .sect-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--jt-space-4);
+}
+#chartsApp .sect-label {
+  font-family: var(--jt-font-mono);
+  font-size: var(--jt-font-xs);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+#chartsApp .key-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--jt-space-2);
+}
+#chartsApp .key-grid label {
+  display: flex;
+  align-items: center;
+  gap: var(--jt-space-2);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--jt-radius-sm);
+  padding: var(--jt-space-2) var(--jt-space-3);
+  font-family: var(--jt-font-mono);
+  font-size: var(--jt-font-sm);
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease, transform 0.08s ease;
+}
+#chartsApp .key-grid label:hover {
+  border-color: var(--gold-dim);
+  transform: translateY(-1px);
+}
+#chartsApp .key-grid label:has(input:checked) {
+  border-color: var(--gold);
+  background: rgba(212, 162, 83, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(212, 162, 83, 0.3);
+}
+#chartsApp .key-grid input[type="radio"] {
+  width: 15px;
+  height: 15px;
+  min-width: 15px;
+}
+#chartsApp .chart-title-row {
+  text-align: center;
+  margin-bottom: var(--jt-space-4);
+}
+#chartsApp .chart-title-row .chart-name {
+  font-size: 1.3rem;
+  font-family: var(--jt-font-serif);
+  color: var(--gold);
+  font-weight: 700;
+  line-height: 1.2;
+}
+#chartsApp .chart-title-row .chart-sub {
+  font-size: var(--jt-font-sm);
+  color: var(--muted);
+  margin-top: var(--jt-space-1);
+}
+#chartsApp .staff-wrap {
+  width: 100%;
+  background: #ddd9d0;
+  border-radius: var(--jt-radius-md);
+  padding: var(--jt-space-4) var(--jt-space-2) var(--jt-space-3);
+  margin-top: var(--jt-space-1);
+  overflow-x: auto;
+  overflow-y: hidden;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06), var(--jt-shadow-sm);
+}
+#chartsApp .staff-wrap svg {
+  display: block;
+  margin: 0 auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  #chartsApp * { transition: none !important; }
+}
+</style>
+
+<!-- ============================================================
      MOBILE / TOUCH RESPONSIVE LAYER
      Everything above this block is untouched — the desktop mouse
      + keyboard experience renders exactly as before. Everything
@@ -3709,6 +4192,7 @@
   @media (pointer: coarse) {
     .app-shell__tab { padding: 10px 16px; min-height: 44px; }
     .app-shell__bar { gap: var(--jt-space-3); }
+    .theme-toggle { min-height: 44px; min-width: 44px; }
 
     .bpm-stepper .bpm-step-btn { width: 34px; height: 36px; font-size: 15px; }
     .bpm-stepper .bpm-input { width: 56px; height: 36px; font-size: 15px; }
@@ -3758,7 +4242,7 @@
     }
     .app-shell__tab { flex-shrink: 0; }
 
-    #scaleTrainerApp, #chordTrainerApp, #intervalTrainerApp, #twoFiveOneApp {
+    #scaleTrainerApp, #chordTrainerApp, #intervalTrainerApp, #twoFiveOneApp, #chartsApp {
       padding-left: var(--jt-space-3);
       padding-right: var(--jt-space-3);
     }
@@ -3773,7 +4257,7 @@
        columns so every button is a big, easy, one-handed thumb
        target instead of a cramped inline row. */
     .action-row, .assess-row, .audio-row, .autocycle-controls,
-    .autocycle-setup-row, .controls, .counter-row, .drill-row,
+    .controls, .counter-row, .drill-row,
     .key-panel-actions, .listen-play-row, .options-row, .play-row,
     .radio-row:not(.direction-toggle), .streak-row {
       flex-wrap: wrap;
@@ -3803,10 +4287,13 @@
 
     .shortcuts-grid, .kbd-grid { grid-template-columns: 1fr !important; }
 
+    #chartsApp .key-grid { grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); }
+
     .panel, .options-panel, .stats-panel, .accuracy-panel,
     .key-panel, .shortcuts-panel { padding: var(--jt-space-3); }
 
-    #scaleTrainerApp .staff-wrap, #intervalTrainerApp #it-staff,
+    #scaleTrainerApp .staff-wrap, #intervalTrainerApp #it-staff-wrap,
+    #chartsApp .staff-wrap, #staff-wrap,
     svg.vf-staff, .staff-wrap svg { max-width: 100%; height: auto; }
   }
 
@@ -3830,11 +4317,13 @@
   <div class="app-shell__bar">
     <div class="app-shell__brand">
       <svg class="app-shell__logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M9 18V5l12-2v13"/>
-        <circle cx="6" cy="18" r="3"/>
-        <circle cx="18" cy="16" r="3"/>
+        <path d="M4 11 L12 4 L20 11"/>
+        <path d="M6 11 V20 H18 V11"/>
+        <path d="M10 20 V15 A2 2 0 0 1 14 15 V20"/>
+        <circle cx="19" cy="7.5" r="1.4" fill="currentColor" stroke="none"/>
+        <path d="M20.3 7.5 V2.5"/>
       </svg>
-      <span class="app-shell__name">Practice Trainer</span>
+      <span class="app-shell__name">The Shed</span>
     </div>
     <nav class="app-shell__tabs" id="appShellTabs">
       <button type="button" class="app-shell__tab is-active" data-target="scaleTrainerApp" aria-pressed="true">
@@ -3866,8 +4355,26 @@
         </svg>
         <span>ii–V–I</span>
       </button>
+      <button type="button" class="app-shell__tab" data-target="chartsApp" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="4.5" width="17" height="15" rx="1.5"/>
+          <path d="M3.5 9.5h17M8 4.5v15M13.5 4.5v15"/>
+        </svg>
+        <span>Charts</span>
+      </button>
     </nav>
   </div>
+  <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Switch to light mode" title="Switch to light mode">
+    <span class="theme-toggle__track">
+      <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z"/></svg>
+      </span>
+      <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+      </span>
+      <span class="theme-toggle__thumb"></span>
+    </span>
+  </button>
 </div>
 
 <!-- ============================================================
@@ -3881,6 +4388,7 @@
     <option value="chordTrainerApp">Chord Arpeggio Trainer</option>
     <option value="intervalTrainerApp">Interval Trainer</option>
     <option value="twoFiveOneApp">ii–V–I Trainer</option>
+    <option value="chartsApp">Charts</option>
   </select>
 </div>
 
@@ -3933,7 +4441,7 @@
 
   <p class="config-section-label">Options</p>
   <div class="options-panel">
-    <label class="option-label">
+    <label class="option-label" id="learnerModeOptionLabel">
       <input type="checkbox" id="learnerMode"> Learner Mode
     </label>
     <label class="option-label is-muted">
@@ -3952,10 +4460,10 @@
         <label><input type="radio" name="scaleDirection" value="both"> Both</label>
       </span>
     </div>
-    <label class="option-label">
+    <label class="option-label" id="fullRangeOptionLabel">
       <input type="checkbox" id="fullRangeMode"> Full Range
     </label>
-    <label class="option-label">
+    <label class="option-label" id="patternModeOptionLabel">
       Pattern
       <select id="patternMode">
         <option value="straight">Straight</option>
@@ -3967,7 +4475,7 @@
         <option value="triads">Triads (1–3–5)</option>
       </select>
     </label>
-    <label class="option-label">
+    <label class="option-label" id="randomPatternOptionLabel">
       <input type="checkbox" id="randomPatternPerCard"> Random pattern per card
     </label>
     <label class="option-label">
@@ -3993,8 +4501,11 @@
     <label class="option-label">
       <input type="checkbox" id="articulationAlternate"> Alternate every other note
     </label>
-    <label class="option-label">
+    <label class="option-label" id="requeueMissedOptionLabel">
       <input type="checkbox" id="requeueMissed" checked> Replay missed scales
+    </label>
+    <label class="option-label" id="adaptiveWeightingOptionLabel">
+      <input type="checkbox" id="adaptiveWeighting" checked> Focus on weak spots
     </label>
   </div>
 
@@ -4002,6 +4513,7 @@
     <button class="btn-secondary" id="randomizeBtn">Randomize</button>
     <button class="btn-primary" id="revealBtn" disabled>Reveal</button>
     <button class="btn-ghost" id="resetBtn">Reset</button>
+    <button class="btn-ghost" id="progressBtn" type="button">📊 Progress</button>
   </div>
 
   <p class="config-section-label practice-only">Drill</p>
@@ -4013,21 +4525,38 @@
   </div>
 
   <!-- ============================================================
-       AUTO-CYCLE MODE — Jerry Coker "Patterns for Jazz" style drill.
-       One scale type + one pattern, auto-advancing through all 12
-       keys in a chosen cyclical order. Hands-free: no Got it/Missed
-       it, just Play/Pause and Exit. Reuses buildNoteSequence(),
-       buildIntervalSequence(), drawStaff(), and SaxSynth.playScale()
-       exactly as the normal Reveal + Play Scale flow does, so it
-       automatically respects whatever Pattern / Rhythm / BPM /
-       Ascending+Descending / Full Range / Instrument Key settings
-       are currently selected above.
+       AUTO-CYCLE MODE — Jerry Coker "Patterns for Jazz" style drill,
+       merged with the former Pattern Cycler mode. One scale/chord
+       context + one pattern, auto-advancing through all 12 keys in a
+       chosen cyclical order. Hands-free: no Got it/Missed it, just
+       Play/Pause and Exit.
+
+       Its own Pattern dropdown (AUTO_CYCLE_PATTERNS, built from the
+       existing PATTERN_LABELS + PATTERN_CYCLER_LIBRARY) covers two
+       different engines tagged per entry:
+         - engine: 'algorithmic' — the scale-length-adaptive patterns
+           (Broken Thirds/Fourths/etc). Resolved via the shared
+           buildSequenceForPattern()/applyPattern(), same as Practice
+           mode, and respects Direction, Full Range, Rhythm, BPM, and
+           Random-pattern-per-card exactly as Practice does.
+         - engine: 'degrees' — the fixed degree-token shapes (arpeggio
+           up/scale down, enclosures, etc), resolved via
+           resolvePatternCycle()/resolveDegreeToken(). These respect
+           Direction (reversing/mirroring the resolved shape) and
+           Rhythm/BPM, but NOT Full Range or Random-pattern-per-card
+           — see updateAutoCycleOptionAvailability() for why those two
+           are disabled while a degree-token pattern is selected here.
+
+       See buildAutoCycleNoteData() for where this branch happens.
   ============================================================= -->
   <div class="autocycle-only" id="autoCyclePanel">
     <div class="panel">
       <p class="panel-label" style="margin:0 0 18px;">Auto-Cycle Setup</p>
       <div class="autocycle-setup-row">
-        <label>Scale Type
+        <label>Pattern
+          <select id="autoCyclePatternSelect"></select>
+        </label>
+        <label>Scale / Chord Context
           <select id="autoCycleTypeSelect"></select>
         </label>
         <label>Cycle Order
@@ -4039,6 +4568,13 @@
             <option value="majorThirds">Major thirds (augmented)</option>
             <option value="minorThirds">Minor thirds (diminished)</option>
             <option value="random">Random</option>
+          </select>
+        </label>
+        <label>Backing
+          <select id="autoCycleBacking">
+            <option value="off">Off</option>
+            <option value="drone">Root Drone</option>
+            <option value="comp">ii–V–I Comp</option>
           </select>
         </label>
       </div>
@@ -4096,6 +4632,42 @@
       </div>
     </div>
   </footer>
+
+  <!-- ============================================================
+       PROGRESS DASHBOARD — Layer 2. Read-only view built entirely
+       from the Layer 1 localStorage history. Lives inside
+       #scaleTrainerApp so it inherits its --bg/--paper/--slate/etc
+       variable aliases automatically.
+  ============================================================= -->
+  <div class="progress-modal-overlay" id="progressModalOverlay">
+    <div class="progress-modal" role="dialog" aria-modal="true" aria-label="Practice progress">
+      <div class="progress-modal-header">
+        <h2>Progress</h2>
+        <button type="button" class="progress-modal-close" id="progressModalClose" aria-label="Close">✕</button>
+      </div>
+
+      <div class="progress-summary-row" id="progressSummaryRow"></div>
+
+      <div class="progress-trend" id="progressTrend"></div>
+
+      <div class="progress-heatmap-wrap">
+        <p class="config-section-label" style="margin-top:0;">Accuracy by scale × key</p>
+        <div class="progress-heatmap-scroll">
+          <table class="progress-heatmap" id="progressHeatmap"></table>
+        </div>
+        <div class="progress-legend">
+          <span><i class="legend-swatch legend-never"></i> Not attempted</span>
+          <span><i class="legend-swatch legend-low"></i> &lt; 60%</span>
+          <span><i class="legend-swatch legend-mid"></i> 60–84%</span>
+          <span><i class="legend-swatch legend-high"></i> 85%+</span>
+        </div>
+      </div>
+
+      <div class="progress-reset-row">
+        <button type="button" class="btn-ghost" id="progressResetBtn">Reset my stats</button>
+      </div>
+    </div>
+  </div>
 </div>
 </div>
 
@@ -4588,6 +5160,8 @@
       <label><input type="radio" name="tfi-progtype" value="minor"> Minor ii–V–i</label>
       <label><input type="radio" name="tfi-progtype" value="turnaround1"> Turnaround (I–vi–ii–V)</label>
       <label><input type="radio" name="tfi-progtype" value="turnaround2"> Turnaround (iii–vi–ii–V)</label>
+      <label><input type="radio" name="tfi-progtype" value="blues"> 12-Bar Blues</label>
+      <label><input type="radio" name="tfi-progtype" value="rhythmChanges"> Rhythm Changes (A section)</label>
     </div>
     <div class="drill-row">
       <span class="row-label">Drill</span>
@@ -4646,6 +5220,46 @@
   </details>
 
 </div>
+
+<!-- ============================================================
+     CHARTS — chord-changes reference viewer. Not a quiz/drill:
+     pick a chart, a key, and an instrument, and it renders the
+     changes as barred measures with chord symbols, transposed
+     the same way the rest of the app transposes.
+============================================================= -->
+<div id="chartsApp" class="trainer-app--hidden">
+
+  <div class="app-header">
+    <img class="brand-logo" alt="Matt on the Move Saxophonist" style="height:105px;width:auto;display:block;margin:0 auto 12px;">
+    <h1>Charts</h1>
+    <p>Chord changes for reference · pick a tune, a key, an instrument</p>
+  </div>
+
+  <div class="card">
+    <div class="sect-header"><span class="sect-label">Chart</span></div>
+    <div class="key-grid" id="charts-chart-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="sect-header"><span class="sect-label">Key</span></div>
+    <div class="key-grid" id="charts-key-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="sect-header"><span class="sect-label">Instrument</span></div>
+    <div class="key-grid" id="charts-instr-grid"></div>
+  </div>
+
+  <div class="card">
+    <div class="chart-title-row">
+      <div class="chart-name" id="charts-title"></div>
+      <div class="chart-sub" id="charts-subtitle"></div>
+    </div>
+    <div class="staff-wrap" id="chartsStaffWrap"></div>
+  </div>
+
+</div>
+
 <!-- ============================================================
      SCALE TRAINER SCRIPT
 ============================================================= -->
@@ -5311,6 +5925,135 @@
   const PC_TO_KEY_NAME = ['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
   const KEY_NAME_TO_PC = {C:0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,F:5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11};
 
+  /* =========================================================
+     Degree-token pattern library (one of the two engines behind
+     Auto-Cycle's merged Pattern dropdown — see AUTO_CYCLE_PATTERNS)
+     ---------------------------------------------------------
+     A "pattern" here is just a name plus a space-separated string
+     of scale-degree tokens, resolved against whatever scale/chord
+     type (SCALE_TYPES entry) is selected in Auto-Cycle's Scale/Chord
+     Context dropdown. This is deliberately a flat data array, not
+     code, so it's easy to hand-extend — add another
+     { name, degrees } line and nothing else needs to change.
+
+     TOKEN GRAMMAR (each space-separated token):
+       "3"      → scale degree 3, spelled however that scale/chord
+                  type normally spells it
+       "b3"     → degree 3, flatted a half-step off its normal
+                  spelling (if that scale already flats the 3rd,
+                  "b3" flats it again — always relative to the
+                  scale's own spelling, not to a major scale)
+       "#4"     → degree 4, sharped a half-step
+       "bb7"/"##2" → double-flat / double-sharp (rare, but supported)
+       "8","9",...→ degree numbers keep counting past the top of the
+                  scale into the next octave (8 = root an octave up,
+                  9 = 2nd an octave up, ...) — this works for scales
+                  of any length, so it's just as valid for a 5-note
+                  pentatonic (where "6" is already up an octave) as
+                  it is for a 7-note scale.
+
+     A NOTE ON THE ENCLOSURE PATTERNS: "chromatic" enclosures below
+     assume the target degree sits a half-step above its lower
+     neighbor (true of a major-7th resolving to the root, or a
+     dominant/Mixolydian b7 resolving up a half-step to the root).
+     For scale types where that neighbor is a whole-step away, the
+     chromatic token still resolves (it always flats/sharps relative
+     to that scale's own spelling of the degree) but the enclosure's
+     musical logic — leaning in from a half-step on both sides — no
+     longer holds. Best used with Major/Dominant/Mixolydian-type
+     contexts unless you're intentionally experimenting.
+
+     What's deliberately NOT included: note-for-note transcribed
+     licks/vocabulary tied to a specific recording or player (that's
+     closer to quoting someone's actual solo than generic scale
+     vocabulary). Everything below is a generic building-block
+     exercise you'd find in countless method/pattern books — skips,
+     broken intervals, arpeggio/scale combos, and standard enclosure
+     shapes. Add your own from books you own — that's what this list
+     is for.
+
+     Also deliberately NOT included: a straight scale up/down, or
+     "broken thirds/fourths" run through the whole scale — the
+     algorithmic half of Auto-Cycle's Pattern dropdown already covers
+     those exactly (Direction: Ascending/Descending/Both, plus
+     Straight/Broken Thirds/Fourths/Fifths/Sixths), so adding
+     degree-token equivalents here would just be two ways to get the
+     identical note sequence, now sitting in the very same dropdown.
+     Everything in this list is something the algorithmic engine
+     structurally can't produce: mixed arpeggio+scalar motion in one
+     line, chromatic enclosure tones, or a short fragment shorter
+     than a full scale run.
+  ========================================================= */
+  const PATTERN_CYCLER_LIBRARY = [
+    { name: "Skip pattern (1 2 3 5)",                   degrees: "1 2 3 5" },
+    { name: "1235 sequenced up the scale",              degrees: "1 2 3 5 2 3 4 6 3 4 5 7 4 5 6 8" },
+    { name: "Arpeggio up, scale down",                  degrees: "1 3 5 8 7 6 5 4 3 2 1" },
+    { name: "Scale up, arpeggio down",                  degrees: "1 2 3 4 5 6 7 8 5 3 1" },
+    { name: "Triad pairs, sequenced up",                degrees: "1 3 5 2 4 6 3 5 7 4 6 8" },
+    { name: "Enclosure of the root (diatonic)",         degrees: "2 7 1" },
+    { name: "Enclosure of the root (chromatic upper)",  degrees: "b2 7 1" },
+    { name: "Double chromatic enclosure of the root",   degrees: "b2 #7 1" },
+    { name: "Enclosure of the 5th (diatonic)",          degrees: "6 4 5" },
+  ];
+
+  // Parses one token like "b3", "##2", "8" into { accDelta, degreeNum }.
+  function parseDegreeToken(token) {
+    const m = /^([#b]*)(\d{1,2})$/i.exec((token || '').trim());
+    if (!m) return null;
+    let accDelta = 0;
+    for (const ch of m[1]) accDelta += (ch === '#' ? 1 : -1);
+    return { accDelta, degreeNum: parseInt(m[2], 10) };
+  }
+
+  // Resolves one degree token into a VexFlow note string (e.g. "eb/4")
+  // against a given card's { notes } (the scale/chord's one-octave note
+  // array, same shape as SCALE_TYPES[i].keys[key]). Accidentals adjust
+  // the SAME letter that degree already uses (matching how "b3"/"#4"
+  // etc. are conventionally read against a given scale), not a
+  // respelling to a different letter.
+  function resolveDegreeToken(token, card) {
+    const parsed = parseDegreeToken(token);
+    if (!parsed) return null;
+    const baseDegrees = card.notes.slice(0, -1); // unique degrees, no repeated top
+    const degCount = baseDegrees.length;
+    const zeroBased = parsed.degreeNum - 1;
+    const idx = ((zeroBased % degCount) + degCount) % degCount;
+    const octaveShift = Math.floor(zeroBased / degCount);
+    let noteStr = shiftOctave(baseDegrees[idx], octaveShift);
+
+    if (parsed.accDelta !== 0) {
+      const slash = noteStr.lastIndexOf("/");
+      const pitch = noteStr.slice(0, slash);
+      const oct = noteStr.slice(slash + 1);
+      const letter = pitch[0];
+      let accSemis = 0;
+      for (const ch of pitch.slice(1)) accSemis += (ch === '#' ? 1 : -1);
+      accSemis += parsed.accDelta;
+      const newAcc = accSemis > 0 ? '#'.repeat(Math.min(accSemis, 2))
+                    : accSemis < 0 ? 'b'.repeat(Math.min(-accSemis, 2))
+                    : '';
+      noteStr = letter + newAcc + "/" + oct;
+    }
+    return noteStr;
+  }
+
+  // Resolves a full pattern definition against a card, returning
+  // parallel arrays of VexFlow note strings and degree-token labels
+  // (the labels double as degree annotations under the staff, same
+  // convention as SCALE_TYPES[i].intervals).
+  function resolvePatternCycle(patternDef, card) {
+    const tokens = patternDef.degrees.trim().split(/\s+/);
+    const notes = [];
+    const labels = [];
+    tokens.forEach(tok => {
+      const noteStr = resolveDegreeToken(tok, card);
+      if (noteStr) { notes.push(noteStr); labels.push(tok); }
+    });
+    return { notes, labels };
+  }
+
+
+
   // Instrument configs — semitone offset is concert = written + offset.
   // showLabel: false means C mode (concert pitch = written, no label needed).
   const INSTR_CONFIGS = {
@@ -5385,6 +6128,8 @@
   }
   const fullRangeMode = document.getElementById("fullRangeMode");
   const requeueMissed = document.getElementById("requeueMissed");
+  const adaptiveWeighting = document.getElementById("adaptiveWeighting");
+  const adaptiveWeightingOptionLabel = document.getElementById("adaptiveWeightingOptionLabel");
   const patternMode  = document.getElementById("patternMode");
   const rhythmMode   = document.getElementById("rhythmMode");
   const randomPatternPerCard = document.getElementById("randomPatternPerCard");
@@ -5410,6 +6155,7 @@
   const scaleTrainerRoot = document.getElementById("scaleTrainerApp");
   const modeTabPractice = document.getElementById("modeTabPractice");
   const modeTabAutoCycle = document.getElementById("modeTabAutoCycle");
+  const autoCyclePatternSelect = document.getElementById("autoCyclePatternSelect");
   const autoCycleTypeSelect = document.getElementById("autoCycleTypeSelect");
   const autoCycleOrderSelect = document.getElementById("autoCycleOrderSelect");
   const autoCycleProgressEl = document.getElementById("autoCycleProgress");
@@ -5420,6 +6166,12 @@
   const autoCyclePlayPauseBtn = document.getElementById("autoCyclePlayPauseBtn");
   const autoCycleExitBtn = document.getElementById("autoCycleExitBtn");
   const autoCycleMetronome = document.getElementById("autoCycleMetronome");
+  const autoCycleBacking = document.getElementById("autoCycleBacking");
+  const fullRangeOptionLabel = document.getElementById("fullRangeOptionLabel");
+  const randomPatternOptionLabel = document.getElementById("randomPatternOptionLabel");
+  const requeueMissedOptionLabel = document.getElementById("requeueMissedOptionLabel");
+  const learnerModeOptionLabel = document.getElementById("learnerModeOptionLabel");
+  const patternModeOptionLabel = document.getElementById("patternModeOptionLabel");
 
   /* =========================================================
      Build checkboxes
@@ -5464,6 +6216,11 @@
     opt.textContent = st.name;
     autoCycleTypeSelect.appendChild(opt);
   });
+
+  // Auto-Cycle's own merged Pattern dropdown (autoCyclePatternSelect) is
+  // populated further down, right after AUTO_CYCLE_PATTERNS is built —
+  // that list is assembled from PATTERN_LABELS + PATTERN_CYCLER_LIBRARY,
+  // both defined later in this file, so it can't happen up here yet.
 
   function getCheckedTypeNames() {
     const checked = [];
@@ -5525,9 +6282,11 @@
     if (revealed && current) renderReveal(current);
     if (autoCycleActive) renderAutoCycleCard();
   });
+  // Practice mode's own algorithmic-only Pattern dropdown — Auto-Cycle
+  // has its own separate merged dropdown (autoCyclePatternSelect) now,
+  // so changing this one no longer needs to touch Auto-Cycle's render.
   patternMode.addEventListener("change", () => {
     if (revealed && current) renderReveal(current);
-    if (autoCycleActive) renderAutoCycleCard();
   });
   rhythmMode.addEventListener("change", () => {
     if (revealed && current) renderReveal(current);
@@ -5608,6 +6367,106 @@
     return arr;
   }
 
+  /* =========================================================
+     PRACTICE HISTORY — Layer 1 (data) + Layer 3 (adaptive weighting)
+
+     Schema (versioned so future changes can't corrupt old data):
+       { version: 1, events: [ { ts, type, key, hit }, ... ] }
+     One event per Got It / Missed It press. Every read is wrapped in
+     try/catch with a safe empty-history fallback — a parse error or
+     missing key should never break practice, just start the record
+     fresh. Capped at HISTORY_MAX_EVENTS (oldest trimmed first) so
+     localStorage can't grow unbounded over years of use; at ~70
+     bytes/event that cap is still tens of thousands of practice
+     sessions' worth of headroom.
+  ========================================================= */
+  const HISTORY_KEY = "shed.scaleTrainer.practiceHistory.v1";
+  const HISTORY_MAX_EVENTS = 20000;
+
+  function loadHistory() {
+    try {
+      const raw = localStorage.getItem(HISTORY_KEY);
+      if (!raw) return { version: 1, events: [] };
+      const parsed = JSON.parse(raw);
+      if (!parsed || !Array.isArray(parsed.events)) return { version: 1, events: [] };
+      return parsed;
+    } catch (e) {
+      return { version: 1, events: [] };
+    }
+  }
+
+  function saveHistory(history) {
+    try {
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+    } catch (e) {
+      // Storage full/unavailable/blocked — practice continues normally,
+      // it just won't be logged this time. Never let this break the app.
+      console.warn("Practice history could not be saved:", e);
+    }
+  }
+
+  function recordAssessment(typeName, keyName, hit) {
+    const history = loadHistory();
+    history.events.push({ ts: Date.now(), type: typeName, key: keyName, hit: !!hit });
+    if (history.events.length > HISTORY_MAX_EVENTS) {
+      history.events = history.events.slice(history.events.length - HISTORY_MAX_EVENTS);
+    }
+    saveHistory(history);
+  }
+
+  function cardStatsKey(typeName, keyName) {
+    return typeName + "||" + keyName;
+  }
+
+  // Map of "type||key" -> { hits, misses } built from the raw event log.
+  function aggregateHistory(events) {
+    const map = new Map();
+    events.forEach(e => {
+      const k = cardStatsKey(e.type, e.key);
+      let s = map.get(k);
+      if (!s) { s = { hits: 0, misses: 0 }; map.set(k, s); }
+      if (e.hit) s.hits++; else s.misses++;
+    });
+    return map;
+  }
+
+  /* ---- Adaptive weighting formula ----
+     Never-attempted and low-accuracy cards get pulled toward the front
+     of the draw order; well-practiced, high-accuracy cards drift toward
+     the back. Uses Laplace-smoothed accuracy (a prior of ADAPTIVE_PRIOR
+     pseudo-hits + pseudo-misses) so a single early miss can't permanently
+     tank a card's weight, and a single early hit can't prematurely mark
+     it "mastered" — it takes a real run of attempts to earn a low weight.
+     Weight is clamped to [MIN, MAX] so no card's probability of being
+     drawn early can ever hit zero — nothing gets starved indefinitely. */
+  const ADAPTIVE_PRIOR = 3;
+  const ADAPTIVE_SPREAD = 4;
+  const ADAPTIVE_MIN_WEIGHT = 0.5;
+  const ADAPTIVE_MAX_WEIGHT = 5;
+
+  function cardWeight(stats) {
+    const hits = stats ? stats.hits : 0;
+    const misses = stats ? stats.misses : 0;
+    const attempts = hits + misses;
+    const smoothedAccuracy = (hits + ADAPTIVE_PRIOR) / (attempts + ADAPTIVE_PRIOR * 2);
+    const w = 1 + (1 - smoothedAccuracy) * ADAPTIVE_SPREAD;
+    return Math.max(ADAPTIVE_MIN_WEIGHT, Math.min(ADAPTIVE_MAX_WEIGHT, w));
+  }
+
+  // Weighted-without-replacement ordering (Efraimidis-Spirakis A-Res):
+  // every card still appears exactly once — this only changes the ORDER,
+  // never drops or duplicates a card — so nothing is ever fully excluded
+  // from a round, no matter how "mastered" it looks. Sorted ascending
+  // because deck is drawn via .pop() (from the end of the array), so the
+  // highest-weight (weakest) cards need to sit at the end to be drawn
+  // first.
+  function weightedDrawOrder(cards, weightFn) {
+    return cards
+      .map(c => ({ c, key: Math.pow(Math.random(), 1 / weightFn(c)) }))
+      .sort((a, b) => a.key - b.key)
+      .map(x => x.c);
+  }
+
   function buildDeck() {
     const checkedNames = new Set(getCheckedTypeNames());
     const cards = [];
@@ -5623,7 +6482,12 @@
         });
       });
     });
-    deck = shuffle(cards);
+    if (adaptiveWeighting && adaptiveWeighting.checked) {
+      const stats = aggregateHistory(loadHistory().events);
+      deck = weightedDrawOrder(cards, (c) => cardWeight(stats.get(cardStatsKey(c.typeName, c.keyName))));
+    } else {
+      deck = shuffle(cards);
+    }
     deckTotal = deck.length;
     cardsDrawn = 0;
     current = null;
@@ -5759,6 +6623,8 @@
     if (assessed || !revealed) return;
     assessed = true;
 
+    if (current) recordAssessment(current.typeName, current.keyName, gotIt);
+
     if (gotIt) {
       streak += 1;
     } else {
@@ -5793,6 +6659,169 @@
     window.setTimeout(() => {
       randomizeBtn.click();
     }, 180);
+  }
+
+  /* =========================================================
+     PROGRESS DASHBOARD — Layer 2 (read-only; never touches deck
+     draw order or logic — that's Layer 3's job in buildDeck()).
+  ========================================================= */
+  const progressModalOverlay = document.getElementById("progressModalOverlay");
+  const progressBtn = document.getElementById("progressBtn");
+  const progressModalClose = document.getElementById("progressModalClose");
+  const progressResetBtn = document.getElementById("progressResetBtn");
+  const progressSummaryRow = document.getElementById("progressSummaryRow");
+  const progressTrend = document.getElementById("progressTrend");
+  const progressHeatmap = document.getElementById("progressHeatmap");
+
+  function accuracyOf(events) {
+    if (!events.length) return null;
+    const hits = events.filter(e => e.hit).length;
+    return hits / events.length;
+  }
+
+  function formatPct(v) {
+    return v === null ? "—" : Math.round(v * 100) + "%";
+  }
+
+  // Consecutive-day streak, counted in the user's local calendar days.
+  // If today hasn't been practiced yet, that alone doesn't break a
+  // streak that's still alive as of yesterday.
+  function computeDayStreak(events) {
+    if (!events.length) return 0;
+    const days = new Set(events.map(e => new Date(e.ts).toDateString()));
+    const cursor = new Date();
+    if (!days.has(cursor.toDateString())) {
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    let streak = 0;
+    while (days.has(cursor.toDateString())) {
+      streak++;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    return streak;
+  }
+
+  function bucketColor(attempts, accuracy) {
+    if (attempts === 0) return "var(--line)";
+    if (accuracy >= 0.85) return "var(--jt-green)";
+    if (accuracy >= 0.6) return "var(--jt-gold)";
+    return "var(--jt-red)";
+  }
+
+  function renderProgressDashboard() {
+    const history = loadHistory();
+    const events = history.events;
+    const stats = aggregateHistory(events);
+
+    // ---- Summary cells ----
+    const overallAcc = accuracyOf(events);
+    const streakDays = computeDayStreak(events);
+    progressSummaryRow.innerHTML = `
+      <div class="progress-stat-cell">
+        <div class="progress-stat-value">${formatPct(overallAcc)}</div>
+        <div class="progress-stat-label">Overall accuracy</div>
+      </div>
+      <div class="progress-stat-cell">
+        <div class="progress-stat-value">${events.length}</div>
+        <div class="progress-stat-label">Cards attempted</div>
+      </div>
+      <div class="progress-stat-cell">
+        <div class="progress-stat-value">${streakDays}</div>
+        <div class="progress-stat-label">Day streak</div>
+      </div>
+    `;
+
+    // ---- 7-day trend ----
+    const weekAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
+    const recentEvents = events.filter(e => e.ts >= weekAgo);
+    const recentAcc = accuracyOf(recentEvents);
+    if (!events.length) {
+      progressTrend.textContent = "No practice logged yet — Got it / Missed it presses will start building this.";
+    } else if (!recentEvents.length) {
+      progressTrend.innerHTML = `No cards logged in the last 7 days. All-time accuracy: <strong>${formatPct(overallAcc)}</strong>.`;
+    } else {
+      progressTrend.innerHTML = `Last 7 days: <strong>${formatPct(recentAcc)}</strong> (${recentEvents.length} cards) &nbsp;·&nbsp; All-time: <strong>${formatPct(overallAcc)}</strong>`;
+    }
+
+    // ---- Heatmap: scale type (rows) x key (columns) ----
+    // Preserve a stable, musically-sensible key order taken from the
+    // scale type with the fullest key list, rather than an arbitrary
+    // Object.keys/Set order.
+    const keyOrder = SCALE_TYPES.reduce((best, st) => {
+      const ks = Object.keys(st.keys);
+      return ks.length > best.length ? ks : best;
+    }, []);
+
+    let html = "<thead><tr><th class=\"progress-row-label\"></th>";
+    keyOrder.forEach(k => { html += `<th>${k}</th>`; });
+    html += "</tr></thead><tbody>";
+
+    SCALE_TYPES.forEach(st => {
+      html += `<tr><th class="progress-row-label">${st.name}</th>`;
+      keyOrder.forEach(k => {
+        if (!st.keys.hasOwnProperty(k)) {
+          html += "<td></td>";
+          return;
+        }
+        const s = stats.get(cardStatsKey(st.name, k));
+        const attempts = s ? s.hits + s.misses : 0;
+        const acc = attempts ? s.hits / attempts : null;
+        const color = bucketColor(attempts, acc || 0);
+        const title = attempts
+          ? `${st.name} ${k}: ${formatPct(acc)} (${attempts} attempt${attempts === 1 ? "" : "s"})`
+          : `${st.name} ${k}: not attempted`;
+        html += `<td title="${title}"><span class="cell-fill" style="background:${color};"></span></td>`;
+      });
+      html += "</tr>";
+    });
+    html += "</tbody>";
+    progressHeatmap.innerHTML = html;
+  }
+
+  function openProgressModal() {
+    renderProgressDashboard();
+    progressModalOverlay.classList.add("is-open");
+    progressResetBtn.textContent = "Reset my stats";
+    progressResetBtn.classList.remove("is-armed");
+  }
+  function closeProgressModal() {
+    progressModalOverlay.classList.remove("is-open");
+  }
+
+  if (progressBtn) progressBtn.addEventListener("click", openProgressModal);
+  if (progressModalClose) progressModalClose.addEventListener("click", closeProgressModal);
+  if (progressModalOverlay) {
+    progressModalOverlay.addEventListener("click", (e) => {
+      if (e.target === progressModalOverlay) closeProgressModal();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && progressModalOverlay && progressModalOverlay.classList.contains("is-open")) {
+      closeProgressModal();
+    }
+  });
+
+  // Two-step confirm (click once to arm, click again within a few
+  // seconds to actually erase) — destructive and there's no undo,
+  // so a single accidental click should never be enough.
+  let resetArmedTimeout = null;
+  if (progressResetBtn) {
+    progressResetBtn.addEventListener("click", () => {
+      if (!progressResetBtn.classList.contains("is-armed")) {
+        progressResetBtn.classList.add("is-armed");
+        progressResetBtn.textContent = "Click again to confirm";
+        resetArmedTimeout = window.setTimeout(() => {
+          progressResetBtn.classList.remove("is-armed");
+          progressResetBtn.textContent = "Reset my stats";
+        }, 4000);
+        return;
+      }
+      window.clearTimeout(resetArmedTimeout);
+      saveHistory({ version: 1, events: [] });
+      renderProgressDashboard();
+      progressResetBtn.classList.remove("is-armed");
+      progressResetBtn.textContent = "Reset my stats";
+    });
   }
 
   /* =========================================================
@@ -5877,6 +6906,44 @@
   // across its prompt render, reveal, and Play Scale audio.
   const PATTERN_KEYS = Object.keys(PATTERN_LABELS);
   const RHYTHM_KEYS  = Object.keys(RHYTHM_LABELS);
+
+  // ---------------------------------------------------------------
+  // Auto-Cycle's merged Pattern dropdown
+  // ---------------------------------------------------------------
+  // Combines the scale-length-adaptive algorithmic patterns (same
+  // family Practice mode's Pattern dropdown uses) with the fixed
+  // degree-token shapes from PATTERN_CYCLER_LIBRARY (formerly Pattern
+  // Cycler's own dropdown). These are NOT resolved the same way under
+  // the hood, so every entry is tagged with which engine resolves it:
+  //   - engine: 'algorithmic' — resolved via buildSequenceForPattern()
+  //     / applyPattern(), same as Practice mode.
+  //   - engine: 'degrees'     — resolved via resolvePatternCycle() /
+  //     resolveDegreeToken(), unchanged from Pattern Cycler.
+  // See buildAutoCycleNoteData() for where this branch actually happens.
+  const AUTO_CYCLE_PATTERNS = [
+    ...PATTERN_KEYS.map(key => ({
+      name: key === 'straight' ? 'Straight' : PATTERN_LABELS[key],
+      engine: 'algorithmic',
+      pattern: key,
+    })),
+    ...PATTERN_CYCLER_LIBRARY.map(p => ({
+      name: p.name,
+      engine: 'degrees',
+      degrees: p.degrees,
+    })),
+  ];
+
+  AUTO_CYCLE_PATTERNS.forEach((p, i) => {
+    const opt = document.createElement("option");
+    opt.value = String(i);
+    opt.textContent = p.name;
+    autoCyclePatternSelect.appendChild(opt);
+  });
+
+  function getAutoCyclePatternDef() {
+    const i = parseInt(autoCyclePatternSelect.value, 10);
+    return AUTO_CYCLE_PATTERNS[i] || AUTO_CYCLE_PATTERNS[0];
+  }
 
   function pickRandomPattern() {
     return PATTERN_KEYS[Math.floor(Math.random() * PATTERN_KEYS.length)];
@@ -6229,17 +7296,18 @@
   /* =========================================================
      Ascending / descending + pattern sequence helpers
   ========================================================= */
-  function buildNoteSequence(card) {
-    const direction = getDirection();
-    const pattern = getEffectivePattern(card);
-
-    // Full range now respects both direction and the technical pattern.
-    if (fullRangeMode && fullRangeMode.checked) {
+  // Core "given a card, a technical pattern key, a direction, and
+  // whether Full Range is on, produce the final note sequence" logic —
+  // shared by Practice mode's buildNoteSequence() below (which reads
+  // pattern/direction/full-range from the shared Options panel) and
+  // Auto-Cycle's algorithmic branch (which reads them from its own,
+  // separate Pattern dropdown instead — see buildAutoCycleNoteData()).
+  function buildSequenceForPattern(card, pattern, direction, isFullRange) {
+    if (isFullRange) {
       return buildFullRangeSequence(card, direction, pattern);
     }
 
-    const notes  = card.notes;
-    const patterned = applyPattern(notes, pattern);
+    const patterned = applyPattern(card.notes, pattern);
 
     if (direction === 'desc') {
       return patterned.slice().reverse();
@@ -6252,13 +7320,9 @@
     return patterned; // 'asc'
   }
 
-  function buildIntervalSequence(card) {
-    // Degree labels only make sense for a straight ascending run
-    const pattern = getEffectivePattern(card);
-    if (pattern !== 'straight') return null;
-    const intervals = card.intervals;
+  // Same idea for the degree-label array shown under the staff.
+  function applyDirectionToIntervals(intervals, direction) {
     if (!intervals) return null;
-    const direction = getDirection();
     if (direction === 'desc') {
       return intervals.slice().reverse();
     }
@@ -6267,6 +7331,21 @@
       return intervals.concat(descending);
     }
     return intervals; // 'asc'
+  }
+
+  function buildNoteSequence(card) {
+    const direction = getDirection();
+    const pattern = getEffectivePattern(card);
+    const isFullRange = !!(fullRangeMode && fullRangeMode.checked);
+    return buildSequenceForPattern(card, pattern, direction, isFullRange);
+  }
+
+  function buildIntervalSequence(card) {
+    // Degree labels only make sense for a straight ascending run
+    const pattern = getEffectivePattern(card);
+    if (pattern !== 'straight') return null;
+    if (!card.intervals) return null;
+    return applyDirectionToIntervals(card.intervals, getDirection());
   }
 
   /* =========================================================
@@ -6545,16 +7624,19 @@
     return SCALE_TYPES.find(st => st.name === autoCycleTypeSelect.value) || SCALE_TYPES[0];
   }
 
-  // Each key in the cycle gets its own random pattern/rhythm (when the
-  // "Random ... per card" checkboxes are on), cached here so the same
-  // choice is used consistently across renderAutoCycleCard() and
+  // Only the algorithmic pattern family supports "Random pattern per
+  // card" (see updateAutoCycleOptionAvailability() for why) — each key
+  // in the cycle still gets its own random pick cached here so the
+  // same choice is used consistently across renderAutoCycleCard() and
   // playAutoCycleCurrent() — both call buildAutoCycleCard() separately
   // for the same index and must agree on what's playing/showing.
   let autoCycleRandState = { index: -1, pattern: null, rhythm: null };
   function ensureAutoCycleRandomization() {
     if (autoCycleRandState.index !== autoCycleIndex) {
       autoCycleRandState.index = autoCycleIndex;
-      autoCycleRandState.pattern = (randomPatternPerCard && randomPatternPerCard.checked) ? pickRandomPattern() : null;
+      const def = getAutoCyclePatternDef();
+      const randomPatternOK = def.engine === 'algorithmic' && randomPatternPerCard && randomPatternPerCard.checked;
+      autoCycleRandState.pattern = randomPatternOK ? pickRandomPattern() : null;
       autoCycleRandState.rhythm  = (randomRhythmPerCard && randomRhythmPerCard.checked) ? pickRandomRhythm() : null;
     }
   }
@@ -6579,18 +7661,67 @@
     autoCycleRandState = { index: -1, pattern: null, rhythm: null };
   }
 
+  // The actual engine branch: given the current card and whichever
+  // pattern is selected in autoCyclePatternSelect, produce the note
+  // sequence + degree/token labels + display flags drawStaff() needs.
+  // This is the one place that decides "algorithmic vs degrees" for
+  // Auto-Cycle — everything else (render, play) just uses the result.
+  function buildAutoCycleNoteData(card) {
+    const def = getAutoCyclePatternDef();
+    const direction = getDirection();
+
+    if (def.engine === 'algorithmic') {
+      // Random-pattern-per-card (if on) overrides the dropdown's choice,
+      // exactly like Practice mode's getEffectivePattern() does.
+      const patternKey = card._pattern || def.pattern;
+      const isFullRange = !!(fullRangeMode && fullRangeMode.checked);
+      const notes = buildSequenceForPattern(card, patternKey, direction, isFullRange);
+      const intervals = (patternKey === 'straight')
+        ? applyDirectionToIntervals(card.intervals, direction)
+        : null;
+      return {
+        notes,
+        intervals,
+        isFullRange,
+        isPatternMode: !isFullRange && patternKey !== 'straight',
+        patternLabel: PATTERN_LABELS[patternKey] || '',
+      };
+    }
+
+    // Degree-token engine: resolve the fixed shape, then apply
+    // Direction generically by reversing/mirroring the already-resolved
+    // note + label arrays. Full Range doesn't apply here — see the
+    // Auto-Cycle header comment and updateAutoCycleOptionAvailability()
+    // for why — so isFullRange is always false for this branch.
+    const resolved = resolvePatternCycle(def, card);
+    let notes = resolved.notes;
+    let labels = resolved.labels;
+    if (direction === 'desc') {
+      notes = notes.slice().reverse();
+      labels = labels.slice().reverse();
+    } else if (direction === 'both') {
+      notes = notes.concat(notes.slice(0, -1).reverse());
+      labels = labels.concat(labels.slice(0, -1).reverse());
+    }
+    return {
+      notes,
+      intervals: labels,
+      isFullRange: false,
+      isPatternMode: true,
+      patternLabel: def.name,
+    };
+  }
+
   function renderAutoCycleCard() {
     const card = buildAutoCycleCard();
+    const data = buildAutoCycleNoteData(card);
     autoCycleProgressEl.textContent = `${autoCycleIndex + 1} / ${autoCycleKeys.length}`;
     autoCycleKeyLabelEl.textContent = card.keyName;
-    autoCycleTypeLabelEl.textContent = card.typeName;
+    autoCycleTypeLabelEl.textContent = data.patternLabel ? `${data.patternLabel} — ${card.typeName}` : card.typeName;
 
-    const isFullRange = fullRangeMode && fullRangeMode.checked;
-    const isPatternMode = !isFullRange && getEffectivePattern(card) !== 'straight';
     const rhythmValue = getEffectiveRhythm(card);
-    const noteSeqForDisplay = buildNoteSequence(card);
-    const articulationsForDisplay = buildArticulationPlan(noteSeqForDisplay.length);
-    drawStaff(noteSeqForDisplay, autoCycleStaffWrapEl, card.typeName, buildIntervalSequence(card), isPatternMode, isFullRange, rhythmValue, articulationsForDisplay);
+    const articulationsForDisplay = buildArticulationPlan(data.notes.length);
+    drawStaff(data.notes, autoCycleStaffWrapEl, card.typeName, data.intervals, data.isPatternMode, data.isFullRange, rhythmValue, articulationsForDisplay);
 
     const label = getConcertLabel(card);
     autoCycleConcertLabelEl.textContent = label || "";
@@ -6603,17 +7734,20 @@
 
   function playAutoCycleCurrent() {
     const card = buildAutoCycleCard();
-    const noteSeq = buildNoteSequence(card);
+    const data = buildAutoCycleNoteData(card);
+    const noteSeq = data.notes;
     const bpm = parseInt(playBpmSelect.value, 10);
-    const isFullRange = fullRangeMode && fullRangeMode.checked;
-    const isPatternMode = !isFullRange && getEffectivePattern(card) !== 'straight';
     const rhythmValue = getEffectiveRhythm(card);
-    const baseDur = getBaseDuration(isPatternMode, isFullRange);
+    const baseDur = getBaseDuration(data.isPatternMode, data.isFullRange);
     const plan = computeRhythmPlan(noteSeq.length, rhythmValue, baseDur);
     const beatFractions = plan.map(p => p.beatFraction);
     const accents = plan.map(p => p.swingLong === true ? 1.15 : p.swingLong === false ? 0.85 : 1.0);
     const articulations = buildArticulationPlan(noteSeq.length);
     const metronomeOn = !!(autoCycleMetronome && autoCycleMetronome.checked);
+    const backing = {
+      mode: autoCycleBacking ? autoCycleBacking.value : 'off',
+      rootNoteStr: card.notes[0], // always the tonic in root position, regardless of which pattern engine built noteSeq
+    };
     autoCycleStopAudio = SaxSynth.playScale(noteSeq, bpm, () => {
       autoCycleStopAudio = null;
       if (!autoCyclePlaying) return;
@@ -6625,7 +7759,7 @@
         renderAutoCycleCard();
         playAutoCycleCurrent();
       }, 500);
-    }, beatFractions, accents, metronomeOn, articulations);
+    }, beatFractions, accents, metronomeOn, articulations, backing);
   }
 
   function setAutoCyclePlaying(playing) {
@@ -6641,11 +7775,49 @@
     }
   }
 
+  // Full Range and Random-pattern-per-card only make sense for the
+  // algorithmic pattern family (see the Auto-Cycle header comment for
+  // the full reasoning) — this greys them out, without touching their
+  // checked state, whenever Auto-Cycle is active AND a degree-token
+  // pattern is currently selected there. Everything else in this list
+  // (Learner Mode, the shared Practice-only Pattern dropdown, Replay
+  // missed scales) is unconditionally irrelevant in Auto-Cycle
+  // regardless of which pattern/engine is selected — Learner Mode and
+  // Replay missed scales only affect Practice's card-reveal/deck-miss
+  // flow, and the shared Pattern dropdown is Practice-only now that
+  // Auto-Cycle has its own separate one (autoCyclePatternSelect) — so
+  // those three are greyed out whenever Auto-Cycle is active, full
+  // stop. Re-enables automatically the moment the relevant condition
+  // stops being true, so Practice mode's use of these same controls
+  // is never affected.
+  function updateAutoCycleOptionAvailability() {
+    const def = getAutoCyclePatternDef();
+    const isDegreeEngine = autoCycleActive && def.engine === 'degrees';
+
+    fullRangeMode.disabled = isDegreeEngine;
+    fullRangeOptionLabel.classList.toggle("is-disabled", isDegreeEngine);
+
+    randomPatternPerCard.disabled = isDegreeEngine;
+    randomPatternOptionLabel.classList.toggle("is-disabled", isDegreeEngine);
+
+    requeueMissed.disabled = autoCycleActive;
+    requeueMissedOptionLabel.classList.toggle("is-disabled", autoCycleActive);
+
+    adaptiveWeighting.disabled = autoCycleActive;
+    adaptiveWeightingOptionLabel.classList.toggle("is-disabled", autoCycleActive);
+
+    learnerMode.disabled = autoCycleActive;
+    learnerModeOptionLabel.classList.toggle("is-disabled", autoCycleActive);
+
+    patternMode.disabled = autoCycleActive;
+    patternModeOptionLabel.classList.toggle("is-disabled", autoCycleActive);
+  }
+
   function enterAutoCycleMode() {
     autoCycleActive = true;
     scaleTrainerRoot.classList.add("mode-autocycle");
-    modeTabPractice.classList.remove("active");
     modeTabAutoCycle.classList.add("active");
+    updateAutoCycleOptionAvailability();
     rebuildAutoCycleKeys();
     renderAutoCycleCard();
   }
@@ -6655,18 +7827,45 @@
     autoCycleActive = false;
     scaleTrainerRoot.classList.remove("mode-autocycle");
     modeTabAutoCycle.classList.remove("active");
-    modeTabPractice.classList.add("active");
+    updateAutoCycleOptionAvailability();
   }
 
-  modeTabPractice.addEventListener("click", () => {
-    if (!autoCycleActive) return;
-    exitAutoCycleMode();
+  autoCycleExitBtn.addEventListener("click", () => { exitAutoCycleMode(); activateTab("practice"); });
+
+  autoCyclePatternSelect.addEventListener("change", () => {
+    const wasPlaying = autoCyclePlaying;
+    setAutoCyclePlaying(false);
+    updateAutoCycleOptionAvailability();
+    renderAutoCycleCard();
+    if (wasPlaying) setAutoCyclePlaying(true);
   });
-  modeTabAutoCycle.addEventListener("click", () => {
-    if (autoCycleActive) return;
-    enterAutoCycleMode();
-  });
-  autoCycleExitBtn.addEventListener("click", exitAutoCycleMode);
+
+
+
+
+  // ---------------------------------------------------------------
+  // Single dispatcher for the two mode tabs (Practice / Auto-Cycle).
+  // Handles the transition explicitly so the active tab's highlighted
+  // state and Auto-Cycle's own active/inactive bookkeeping never fall
+  // out of sync with each other, regardless of which tab was
+  // previously showing.
+  // ---------------------------------------------------------------
+  function activateTab(target) {
+    if (target === "autocycle" && autoCycleActive) return;
+    if (target === "practice" && !autoCycleActive) return;
+
+    if (autoCycleActive) exitAutoCycleMode();
+    modeTabPractice.classList.remove("active");
+
+    if (target === "autocycle") {
+      enterAutoCycleMode();
+    } else {
+      modeTabPractice.classList.add("active");
+    }
+  }
+
+  modeTabPractice.addEventListener("click", () => activateTab("practice"));
+  modeTabAutoCycle.addEventListener("click", () => activateTab("autocycle"));
 
   autoCycleTypeSelect.addEventListener("change", () => {
     const wasPlaying = autoCyclePlaying;
@@ -9151,6 +10350,51 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
     { key:'Bb', chords:[{roman:'iii',chord:'Dm7',third:'F',seventh:'C'},{roman:'vi',chord:'Gm7',third:'Bb',seventh:'F'},{roman:'ii',chord:'Cm7',third:'Eb',seventh:'Bb'},{roman:'V',chord:'F7',third:'A',seventh:'Eb'}] },
     { key:'B', chords:[{roman:'iii',chord:'D#m7',third:'F#',seventh:'C#'},{roman:'vi',chord:'G#m7',third:'B',seventh:'F#'},{roman:'ii',chord:'C#m7',third:'E',seventh:'B'},{roman:'V',chord:'F#7',third:'A#',seventh:'E'}] },
   ];
+
+  // 12-bar blues (simple/traditional): I7 x4 | IV7 x2 I7 x2 | V7 IV7 I7 I7.
+  // All chords are dominant 7ths, so every chord's own 3rd/7th is a
+  // tritone apart. A couple of keys reuse an enharmonically identical
+  // chord (e.g. Gb blues' I chord is spelled F#7) so every chord name
+  // resolves against this file's existing one-spelling-per-pitch-class
+  // CHORD_VOICINGS table.
+  const BLUES_VL = 'Every chord here is a dominant 7th. I7 → IV7 (e.g. bar 4→5): the 7th of I7 resolves down a half step into the 3rd of IV7 (Bb→A in a C blues) — the same half-step pull as a V7→I resolution. IV7 → I7 (bar 6→7, 10→11) works in reverse: the 7th of IV7 resolves up a half step into the 3rd of I7 (Eb→E). The one spot without a half-step pull is V7 → IV7 (bar 9→10): both guide tones just slide down a whole step in parallel (B→A and F→Eb) before IV7 resolves normally back to I7.';
+  const BLUES_PROGRESSIONS = [
+    { key:'C', vl: BLUES_VL, chords:[{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'IV',chord:'F7',third:'A',seventh:'Eb'},{roman:'IV',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'V',chord:'G7',third:'B',seventh:'F'},{roman:'IV',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'C7',third:'E',seventh:'Bb'}] },
+    { key:'Db', vl: BLUES_VL, chords:[{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'IV',chord:'F#7',third:'A#',seventh:'E'},{roman:'IV',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'V',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'IV',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Db7',third:'F',seventh:'Cb'}] },
+    { key:'D', vl: BLUES_VL, chords:[{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'IV',chord:'G7',third:'B',seventh:'F'},{roman:'IV',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'V',chord:'A7',third:'C#',seventh:'G'},{roman:'IV',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'D7',third:'F#',seventh:'C'}] },
+    { key:'Eb', vl: BLUES_VL, chords:[{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'IV',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'IV',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'V',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'IV',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Eb7',third:'G',seventh:'Db'}] },
+    { key:'E', vl: BLUES_VL, chords:[{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'IV',chord:'A7',third:'C#',seventh:'G'},{roman:'IV',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'V',chord:'B7',third:'D#',seventh:'A'},{roman:'IV',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'E7',third:'G#',seventh:'D'}] },
+    { key:'F', vl: BLUES_VL, chords:[{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'IV',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'IV',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'V',chord:'C7',third:'E',seventh:'Bb'},{roman:'IV',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'F7',third:'A',seventh:'Eb'}] },
+    { key:'Gb', vl: BLUES_VL, chords:[{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'IV',chord:'B7',third:'D#',seventh:'A'},{roman:'IV',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'V',chord:'Db7',third:'F',seventh:'Cb'},{roman:'IV',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'F#7',third:'A#',seventh:'E'}] },
+    { key:'G', vl: BLUES_VL, chords:[{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'IV',chord:'C7',third:'E',seventh:'Bb'},{roman:'IV',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'V',chord:'D7',third:'F#',seventh:'C'},{roman:'IV',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'G7',third:'B',seventh:'F'}] },
+    { key:'Ab', vl: BLUES_VL, chords:[{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'IV',chord:'Db7',third:'F',seventh:'Cb'},{roman:'IV',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'V',chord:'Eb7',third:'G',seventh:'Db'},{roman:'IV',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Ab7',third:'C',seventh:'Gb'}] },
+    { key:'A', vl: BLUES_VL, chords:[{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'IV',chord:'D7',third:'F#',seventh:'C'},{roman:'IV',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'V',chord:'E7',third:'G#',seventh:'D'},{roman:'IV',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'A7',third:'C#',seventh:'G'}] },
+    { key:'Bb', vl: BLUES_VL, chords:[{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'IV',chord:'Eb7',third:'G',seventh:'Db'},{roman:'IV',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'V',chord:'F7',third:'A',seventh:'Eb'},{roman:'IV',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'Bb7',third:'D',seventh:'Ab'}] },
+    { key:'B', vl: BLUES_VL, chords:[{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'IV',chord:'E7',third:'G#',seventh:'D'},{roman:'IV',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'V',chord:'F#7',third:'A#',seventh:'E'},{roman:'IV',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'B7',third:'D#',seventh:'A'}] },
+  ];
+
+  // Rhythm Changes, A section (plain/vanilla): | I | VI7 | ii | V | x2,
+  // i.e. the same I-vi-ii-V shape as TURNAROUND_PROGRESSIONS above, but
+  // with the vi chord swapped for its dominant-7th version (VI7 — a
+  // secondary dominant resolving to ii) and the whole 4-chord cycle
+  // played twice, which is what gives Rhythm Changes its faster-feeling
+  // harmonic motion versus a plain turnaround.
+  const RHYTHM_CHANGES_VL = 'VI7 is a secondary dominant (V7/ii). Because ii is minor, it doesn’t resolve quite like a normal V7→I: VI7’s 3rd (the chromatic, borrowed leading tone) resolves up a half step directly into the root of ii (C#→D in a C-key chart), while VI7’s 7th resolves down a whole step into the ♭3rd of ii (G→F) rather than a half step, since minor ii has no note a half step below it to land on. ii → V → I then resolves the normal ii-V-I way.';
+  const RHYTHM_CHANGES_PROGRESSIONS = [
+    { key:'C', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Cmaj7',third:'E',seventh:'B'},{roman:'VI',chord:'A7',third:'C#',seventh:'G'},{roman:'ii',chord:'Dm7',third:'F',seventh:'C'},{roman:'V',chord:'G7',third:'B',seventh:'F'},{roman:'I',chord:'Cmaj7',third:'E',seventh:'B'},{roman:'VI',chord:'A7',third:'C#',seventh:'G'},{roman:'ii',chord:'Dm7',third:'F',seventh:'C'},{roman:'V',chord:'G7',third:'B',seventh:'F'}] },
+    { key:'Db', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Dbmaj7',third:'F',seventh:'C'},{roman:'VI',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'ii',chord:'Ebm7',third:'Gb',seventh:'Db'},{roman:'V',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'I',chord:'Dbmaj7',third:'F',seventh:'C'},{roman:'VI',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'ii',chord:'Ebm7',third:'Gb',seventh:'Db'},{roman:'V',chord:'Ab7',third:'C',seventh:'Gb'}] },
+    { key:'D', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Dmaj7',third:'F#',seventh:'C#'},{roman:'VI',chord:'B7',third:'D#',seventh:'A'},{roman:'ii',chord:'Em7',third:'G',seventh:'D'},{roman:'V',chord:'A7',third:'C#',seventh:'G'},{roman:'I',chord:'Dmaj7',third:'F#',seventh:'C#'},{roman:'VI',chord:'B7',third:'D#',seventh:'A'},{roman:'ii',chord:'Em7',third:'G',seventh:'D'},{roman:'V',chord:'A7',third:'C#',seventh:'G'}] },
+    { key:'Eb', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Ebmaj7',third:'G',seventh:'D'},{roman:'VI',chord:'C7',third:'E',seventh:'Bb'},{roman:'ii',chord:'Fm7',third:'Ab',seventh:'Eb'},{roman:'V',chord:'Bb7',third:'D',seventh:'Ab'},{roman:'I',chord:'Ebmaj7',third:'G',seventh:'D'},{roman:'VI',chord:'C7',third:'E',seventh:'Bb'},{roman:'ii',chord:'Fm7',third:'Ab',seventh:'Eb'},{roman:'V',chord:'Bb7',third:'D',seventh:'Ab'}] },
+    { key:'E', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Emaj7',third:'G#',seventh:'D#'},{roman:'VI',chord:'Db7',third:'F',seventh:'Cb'},{roman:'ii',chord:'F#m7',third:'A',seventh:'E'},{roman:'V',chord:'B7',third:'D#',seventh:'A'},{roman:'I',chord:'Emaj7',third:'G#',seventh:'D#'},{roman:'VI',chord:'Db7',third:'F',seventh:'Cb'},{roman:'ii',chord:'F#m7',third:'A',seventh:'E'},{roman:'V',chord:'B7',third:'D#',seventh:'A'}] },
+    { key:'F', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Fmaj7',third:'A',seventh:'E'},{roman:'VI',chord:'D7',third:'F#',seventh:'C'},{roman:'ii',chord:'Gm7',third:'Bb',seventh:'F'},{roman:'V',chord:'C7',third:'E',seventh:'Bb'},{roman:'I',chord:'Fmaj7',third:'A',seventh:'E'},{roman:'VI',chord:'D7',third:'F#',seventh:'C'},{roman:'ii',chord:'Gm7',third:'Bb',seventh:'F'},{roman:'V',chord:'C7',third:'E',seventh:'Bb'}] },
+    { key:'Gb', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Gbmaj7',third:'Bb',seventh:'F'},{roman:'VI',chord:'Eb7',third:'G',seventh:'Db'},{roman:'ii',chord:'Abm7',third:'Cb',seventh:'Gb'},{roman:'V',chord:'Db7',third:'F',seventh:'Cb'},{roman:'I',chord:'Gbmaj7',third:'Bb',seventh:'F'},{roman:'VI',chord:'Eb7',third:'G',seventh:'Db'},{roman:'ii',chord:'Abm7',third:'Cb',seventh:'Gb'},{roman:'V',chord:'Db7',third:'F',seventh:'Cb'}] },
+    { key:'G', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Gmaj7',third:'B',seventh:'F#'},{roman:'VI',chord:'E7',third:'G#',seventh:'D'},{roman:'ii',chord:'Am7',third:'C',seventh:'G'},{roman:'V',chord:'D7',third:'F#',seventh:'C'},{roman:'I',chord:'Gmaj7',third:'B',seventh:'F#'},{roman:'VI',chord:'E7',third:'G#',seventh:'D'},{roman:'ii',chord:'Am7',third:'C',seventh:'G'},{roman:'V',chord:'D7',third:'F#',seventh:'C'}] },
+    { key:'Ab', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Abmaj7',third:'C',seventh:'G'},{roman:'VI',chord:'F7',third:'A',seventh:'Eb'},{roman:'ii',chord:'Bbm7',third:'Db',seventh:'Ab'},{roman:'V',chord:'Eb7',third:'G',seventh:'Db'},{roman:'I',chord:'Abmaj7',third:'C',seventh:'G'},{roman:'VI',chord:'F7',third:'A',seventh:'Eb'},{roman:'ii',chord:'Bbm7',third:'Db',seventh:'Ab'},{roman:'V',chord:'Eb7',third:'G',seventh:'Db'}] },
+    { key:'A', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Amaj7',third:'C#',seventh:'G#'},{roman:'VI',chord:'F#7',third:'A#',seventh:'E'},{roman:'ii',chord:'Bm7',third:'D',seventh:'A'},{roman:'V',chord:'E7',third:'G#',seventh:'D'},{roman:'I',chord:'Amaj7',third:'C#',seventh:'G#'},{roman:'VI',chord:'F#7',third:'A#',seventh:'E'},{roman:'ii',chord:'Bm7',third:'D',seventh:'A'},{roman:'V',chord:'E7',third:'G#',seventh:'D'}] },
+    { key:'Bb', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Bbmaj7',third:'D',seventh:'A'},{roman:'VI',chord:'G7',third:'B',seventh:'F'},{roman:'ii',chord:'Cm7',third:'Eb',seventh:'Bb'},{roman:'V',chord:'F7',third:'A',seventh:'Eb'},{roman:'I',chord:'Bbmaj7',third:'D',seventh:'A'},{roman:'VI',chord:'G7',third:'B',seventh:'F'},{roman:'ii',chord:'Cm7',third:'Eb',seventh:'Bb'},{roman:'V',chord:'F7',third:'A',seventh:'Eb'}] },
+    { key:'B', vl: RHYTHM_CHANGES_VL, chords:[{roman:'I',chord:'Bmaj7',third:'D#',seventh:'A#'},{roman:'VI',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'ii',chord:'C#m7',third:'E',seventh:'B'},{roman:'V',chord:'F#7',third:'A#',seventh:'E'},{roman:'I',chord:'Bmaj7',third:'D#',seventh:'A#'},{roman:'VI',chord:'Ab7',third:'C',seventh:'Gb'},{roman:'ii',chord:'C#m7',third:'E',seventh:'B'},{roman:'V',chord:'F#7',third:'A#',seventh:'E'}] },
+  ];
+
   // [note, octave] pairs. ii=min7, V=dom7, I=maj7
   const CHORD_VOICINGS = {
     'Dm7':   [['D',3],['F',3],['A',3],['C',4]],
@@ -9275,12 +10519,18 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
     if (t === 'minor') return MINOR_PROGRESSIONS;
     if (t === 'turnaround1') return TURNAROUND_PROGRESSIONS;
     if (t === 'turnaround2') return TURNAROUND2_PROGRESSIONS;
+    if (t === 'blues') return BLUES_PROGRESSIONS;
+    if (t === 'rhythmChanges') return RHYTHM_CHANGES_PROGRESSIONS;
     return PROGRESSIONS;
   }
 
+  // Not currently branched on anywhere (getChordSeq()/getProgressions()
+  // already handle every type generically via each card's .chords array),
+  // but kept in sync in case future UI wants to distinguish "multi-chord
+  // progression" types from the plain 3-chord ii-V-I/ii-V-i.
   function isTurnaround() {
     const t = progType();
-    return t === 'turnaround1' || t === 'turnaround2';
+    return t === 'turnaround1' || t === 'turnaround2' || t === 'blues' || t === 'rhythmChanges';
   }
 
   // Normalizes any current card (major/minor ii-V-I, which store fixed
@@ -9426,7 +10676,7 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
         deck.splice(Math.floor(Math.random() * (deck.length + 1)), 0, current);
       }
       resultEl.style.color = '#eb5757';
-      resultEl.textContent = '✗  Key of ' + fmt(current.key) + (progType() === 'minor' ? ' minor' : ' major');
+      resultEl.textContent = '✗  Key of ' + fmt(current.key) + ' ' + tonalityLabel();
     }
     updateStats();
     setTimeout(nextCard, 1500);
@@ -9450,7 +10700,7 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
       ? `<div class="vl-section"><strong>Voice leading:</strong> ${current.vl}</div>`
       : '';
     answerBody.innerHTML = `
-      <div class="gt-table" style="grid-template-columns:repeat(${chords.length},1fr);">${cols}</div>
+      <div class="gt-table" style="grid-template-columns:repeat(auto-fit,minmax(84px,1fr));">${cols}</div>
       ${vlHtml}`;
   }
 
@@ -9459,7 +10709,20 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
     if (t === 'minor') return 'ii–V–i';
     if (t === 'turnaround1') return 'I–vi–ii–V';
     if (t === 'turnaround2') return 'iii–vi–ii–V';
+    if (t === 'blues') return '12-bar blues (I7–IV7–V7)';
+    if (t === 'rhythmChanges') return 'Rhythm Changes A (I–VI7–ii–V)';
     return 'ii–V–I';
+  }
+
+  // Word used in the Listen-mode answer choices and result text ("F blues",
+  // "Bb minor", "D major", etc.) — blues isn't really "major" or "minor"
+  // tonally (it's built from dominant 7ths throughout), so it gets its own
+  // word instead of defaulting to "major".
+  function tonalityLabel() {
+    const t = progType();
+    if (t === 'minor') return 'minor';
+    if (t === 'blues') return 'blues';
+    return 'major';
   }
 
   // ── Core app ───────────────────────────────────────────────────────
@@ -9483,8 +10746,7 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
     if (dm === 'listen') {
       displayCard.style.display = 'none';
       listenPanel.style.display = '';
-      // Update prompt for major / minor / turnaround
-      const isMinor = progType() === 'minor';
+      // Update prompt for major / minor / turnaround / blues / rhythm changes
       const romanLabel = progressionRomanLabel();
       const listenPromptEl = document.getElementById('tfi-listen-prompt');
       if (listenPromptEl) listenPromptEl.textContent = `What key is this ${romanLabel} in?`;
@@ -9496,7 +10758,7 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
       const choicesEl = document.getElementById('tfi-listen-choices');
       choicesEl.innerHTML = '';
       const choices = generateListenChoices(current.key);
-      const tonality = isMinor ? 'minor' : 'major';
+      const tonality = tonalityLabel();
       ['A','B','C','D'].forEach((lbl, i) => {
         const btn = document.createElement('button');
         btn.className = 'btn-reveal';
@@ -9516,6 +10778,7 @@ function deselectAllKeys() { document.querySelectorAll('#key-list .key-check').f
       const romanLabel = progressionRomanLabel();
       promptLabel.textContent = `Name the guide tones (3rds & 7ths) for each chord (${romanLabel})`;
       const seq = getChordSeq(current);
+      progEl.classList.toggle('is-long', seq.length > 5);
       progEl.innerHTML = seq
         .map(c => `<span>${fmt(c.chord)}</span>`)
         .join('<span class="arr"> → </span>');
@@ -9865,7 +11128,89 @@ const SaxSynth = (() => {
     return () => { try { osc.stop(); } catch (e) {} };
   }
 
-  function playScale(noteStrings, bpm, onDone, beatFractions, accents, metronomeOn, articulations) {
+  // Soft, sustained background tone — deliberately a different timbre
+  // than playNote's sax voice (mellow triangle wave, slow attack/
+  // release, low gain) so it reads as a backing pad sitting under the
+  // lead line, not competing with it. Used for both the root drone and
+  // the ii-V-I comp stabs (just with a shorter duration/held length for
+  // the latter). Returns a stop function, same shape as playNote's.
+  function playPad(audioCtx, freq, startTime, duration, bus, peakGain) {
+    const osc = audioCtx.createOscillator();
+    osc.type = "triangle";
+    osc.frequency.setValueAtTime(freq, startTime);
+
+    const lp = audioCtx.createBiquadFilter();
+    lp.type = "lowpass";
+    lp.frequency.setValueAtTime(1400, startTime);
+    lp.Q.value = 0.4;
+
+    const env = audioCtx.createGain();
+    const attack  = Math.min(0.25, duration * 0.25);
+    const release = Math.min(0.3, duration * 0.3);
+    env.gain.setValueAtTime(0, startTime);
+    env.gain.linearRampToValueAtTime(peakGain, startTime + attack);
+    env.gain.setValueAtTime(peakGain, startTime + Math.max(attack, duration - release));
+    env.gain.linearRampToValueAtTime(0, startTime + duration);
+
+    osc.connect(lp);
+    lp.connect(env);
+    env.connect(bus);
+
+    osc.start(startTime);
+    osc.stop(startTime + duration + 0.02);
+
+    return function stopEarly() {
+      const now = audioCtx.currentTime;
+      env.gain.cancelScheduledValues(now);
+      env.gain.setValueAtTime(env.gain.value, now);
+      env.gain.linearRampToValueAtTime(0, now + 0.08);
+      osc.stop(now + 0.1);
+    };
+  }
+
+  // Schedules the Auto-Cycle "Backing" option under a phrase: either a
+  // sustained root drone, or a simple guide-tone ii-V-I comp (three
+  // two-note stabs, evenly spaced across the phrase — no bar/meter
+  // awareness needed since it just divides the phrase into thirds).
+  // Both are deliberately simple: this isn't full chord-scale voicing,
+  // just enough harmonic context to solo against. Always resolves the
+  // ii-V-I relative to a generic major-key context around the current
+  // cycling root, independent of whatever scale/mode is actually being
+  // drilled melodically (keeps this sensible even over modal/blues/etc.
+  // contexts, where a "real" ii-V-I isn't well-defined anyway).
+  function scheduleBacking(audioCtx, backing, cumulativeBeats, beatSec, stoppers) {
+    if (!backing || !backing.mode || backing.mode === 'off' || !backing.rootNoteStr) return;
+    const bus = audioCtx.createGain();
+    bus.gain.setValueAtTime(1, audioCtx.currentTime);
+    bus.connect(audioCtx.destination);
+
+    const rootMidi = vexToMidi(backing.rootNoteStr);
+    const totalDur = cumulativeBeats * beatSec;
+    const now = audioCtx.currentTime;
+
+    if (backing.mode === 'drone') {
+      const freq = midiToHz(rootMidi - 12); // an octave down — bass register, under the lead line
+      stoppers.push(playPad(audioCtx, freq, now, totalDur, bus, 0.15));
+    } else if (backing.mode === 'comp') {
+      const segDur = totalDur / 3;
+      const stabDur = segDur * 0.92; // small gap before the next stab
+      // Guide-tone (3rd + 7th) voicings, one octave down from the lead
+      // register. The ii chord's 7th (root+12) resolves down a half
+      // step into the V chord's 3rd (root+11) — standard ii-V voice
+      // leading — then V's 7th resolves up a half step into I's 3rd.
+      const voicings = [
+        [rootMidi + 5,  rootMidi + 12], // ii (m7): b3, b7
+        [rootMidi + 11, rootMidi + 17], // V (7):   3,  b7
+        [rootMidi + 4,  rootMidi + 11], // I (maj7): 3, 7
+      ];
+      voicings.forEach((pair, i) => {
+        const t = now + i * segDur;
+        pair.forEach(m => stoppers.push(playPad(audioCtx, midiToHz(m - 12), t, stabDur, bus, 0.13)));
+      });
+    }
+  }
+
+  function playScale(noteStrings, bpm, onDone, beatFractions, accents, metronomeOn, articulations, backing) {
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     if (!AudioCtx) { if (onDone) onDone(); return () => {}; }
 
@@ -9938,6 +11283,8 @@ const SaxSynth = (() => {
       }
     }
 
+    scheduleBacking(audioCtx, backing, cumulativeBeats, beatSec, stoppers);
+
     // Schedule completion callback
     const totalTime = cumulativeBeats * beatSec * 1000 + 150;
     const doneTimer = setTimeout(() => {
@@ -9962,6 +11309,309 @@ const SaxSynth = (() => {
 </script>
 
 <!-- ============================================================
+     CHARTS SCRIPT — chord-changes reference viewer.
+     Self-contained module: its own chart data, its own chromatic
+     transposition helpers, its own instrument-key offsets (same
+     convention as the Scale Trainer's, duplicated here since each
+     panel's script is independently scoped), and a VexFlow renderer
+     that draws barred measures + chord-symbol text (no notated
+     melody — this is a look-up reference, not a drilled mode).
+============================================================= -->
+<script>
+(function () {
+  "use strict";
+
+  /* =========================================================
+     CHART_DATA — hand-editable. Add new charts by pushing another
+     object in this shape. "key" is the concert-pitch key the chart
+     is written in; measures use chord symbols, "%" repeats the
+     previous measure's chord(s), and "|" fits multiple chords in
+     one bar (e.g. "Bb6|G7").
+  ========================================================= */
+  const CHART_DATA = [
+    {
+      id: "blues",
+      title: "12-Bar Blues",
+      key: "Bb",
+      availableKeys: ["Bb", "F", "C", "G", "Eb", "Ab"],
+      timeSig: "4/4",
+      sections: [
+        { label: null, measures: [
+          "Bb7",  "Eb7", "Bb7",     "Bb7",
+          "Eb7",  "Eb7", "Bb7",     "Dm7|G7",
+          "Cm7",  "F7",  "Bb7|G7",  "Cm7|F7"
+        ]}
+      ]
+    },
+    {
+      id: "rhythm",
+      title: "Rhythm Changes",
+      key: "Bb",
+      availableKeys: ["Bb", "Eb", "F", "C"],
+      timeSig: "4/4",
+      sections: [
+        { label: "A", measures: ["Bb6", "G7", "Cm7", "F7", "Dm7", "G7", "Cm7", "F7"] },
+        { label: "A", measures: ["Bb6", "G7", "Cm7", "F7", "Dm7", "G7", "Cm7", "F7"] },
+        { label: "B", measures: ["D7", "D7", "G7", "G7", "C7", "C7", "F7", "F7"] },
+        { label: "A", measures: ["Bb6", "G7", "Cm7", "F7", "Dm7", "G7", "Cm7", "F7"] }
+      ]
+    }
+  ];
+
+  /* =========================================================
+     Chromatic transposition helpers — flats-preferred spelling,
+     which reads naturally for every key these two charts use
+     (Bb/Eb/F/C/G/Ab). Self-contained, no dependency on the other
+     panels' theory helpers.
+  ========================================================= */
+  const FLAT_CHROMATIC = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"];
+  const NOTE_LETTER_SEMITONES = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+
+  function noteNameToSemitone(name) {
+    const letter = name[0].toUpperCase();
+    let val = NOTE_LETTER_SEMITONES[letter];
+    for (const ch of name.slice(1)) {
+      if (ch === "#") val += 1;
+      else if (ch === "b") val -= 1;
+    }
+    return ((val % 12) + 12) % 12;
+  }
+  function semitoneToFlatName(semi) {
+    return FLAT_CHROMATIC[((semi % 12) + 12) % 12];
+  }
+
+  // Parses "Bb7", "Cm7", "F#dim7", "G7/B" -> { root, quality, bass }
+  function parseChordSymbol(sym) {
+    const m = sym.match(/^([A-Ga-g])([#b]?)([^/]*)(?:\/([A-Ga-g][#b]?))?$/);
+    if (!m) return null;
+    return { root: m[1].toUpperCase() + m[2], quality: m[3] || "", bass: m[4] || null };
+  }
+  function transposeChordSymbol(sym, semitones) {
+    const p = parseChordSymbol(sym);
+    if (!p) return sym; // unparseable symbol — leave untouched rather than guess
+    const newRoot = semitoneToFlatName(noteNameToSemitone(p.root) + semitones);
+    const newBass = p.bass ? semitoneToFlatName(noteNameToSemitone(p.bass) + semitones) : null;
+    return newRoot + p.quality + (newBass ? "/" + newBass : "");
+  }
+
+  // Expands "%" (repeat previous measure) into the real chord text.
+  function expandMeasures(measures) {
+    const out = [];
+    let last = null;
+    measures.forEach((m) => {
+      const val = (m === "%") ? last : m;
+      out.push(val);
+      last = val;
+    });
+    return out;
+  }
+
+  /* =========================================================
+     Instrument transposition — same offsets/convention as the
+     Scale Trainer (concert = written + offset), duplicated here
+     since each panel's script is independently scoped.
+  ========================================================= */
+  const INSTR_CONFIGS = {
+    Bb: { display: "B♭", offset: -2 },
+    Eb: { display: "E♭", offset: -9 },
+    F:  { display: "F",  offset: -7 },
+    A:  { display: "A",  offset: -3 },
+    G:  { display: "G",  offset: -5 },
+    C:  { display: "C",  offset: 0  }
+  };
+
+  /* =========================================================
+     State + DOM refs
+  ========================================================= */
+  let activeChartId = CHART_DATA[0].id;
+  let activeKey = CHART_DATA[0].key;
+  let activeInstr = "Bb";
+
+  const chartGridEl = document.getElementById("charts-chart-grid");
+  const keyGridEl = document.getElementById("charts-key-grid");
+  const instrGridEl = document.getElementById("charts-instr-grid");
+  const titleEl = document.getElementById("charts-title");
+  const subtitleEl = document.getElementById("charts-subtitle");
+  const staffWrapEl = document.getElementById("chartsStaffWrap");
+
+  function getActiveChart() {
+    return CHART_DATA.find((c) => c.id === activeChartId) || CHART_DATA[0];
+  }
+
+  /* =========================================================
+     Build the pill selectors (chart / key / instrument)
+  ========================================================= */
+  function buildChartGrid() {
+    chartGridEl.innerHTML = "";
+    CHART_DATA.forEach((chart) => {
+      const label = document.createElement("label");
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = "charts-chart";
+      input.value = chart.id;
+      input.checked = chart.id === activeChartId;
+      input.addEventListener("change", () => {
+        activeChartId = chart.id;
+        const chartObj = getActiveChart();
+        if (!chartObj.availableKeys.includes(activeKey)) activeKey = chartObj.key;
+        buildKeyGrid();
+        render();
+      });
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(chart.title));
+      chartGridEl.appendChild(label);
+    });
+  }
+
+  function buildKeyGrid() {
+    const chart = getActiveChart();
+    keyGridEl.innerHTML = "";
+    chart.availableKeys.forEach((key) => {
+      const label = document.createElement("label");
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = "charts-key";
+      input.value = key;
+      input.checked = key === activeKey;
+      input.addEventListener("change", () => {
+        activeKey = key;
+        render();
+      });
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(key));
+      keyGridEl.appendChild(label);
+    });
+  }
+
+  function buildInstrGrid() {
+    instrGridEl.innerHTML = "";
+    Object.keys(INSTR_CONFIGS).forEach((instrKey) => {
+      const cfg = INSTR_CONFIGS[instrKey];
+      const label = document.createElement("label");
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = "charts-instr";
+      input.value = instrKey;
+      input.checked = instrKey === activeInstr;
+      input.addEventListener("change", () => {
+        activeInstr = instrKey;
+        render();
+      });
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(cfg.display));
+      instrGridEl.appendChild(label);
+    });
+  }
+
+  /* =========================================================
+     Rendering — plain barred staves (no clef, no notated melody)
+     with chord-symbol text drawn above each measure via the
+     VexFlow SVG context's fillText, laid out in rows that never
+     span a section boundary so A/B labels line up cleanly.
+  ========================================================= */
+  const MEASURES_PER_LINE = 4;
+  const MEASURE_WIDTH = 130;
+  const LINE_HEIGHT = 95;
+  const LEFT_MARGIN = 14;
+  const TOP_MARGIN = 34;
+
+  function chunk(arr, size) {
+    const out = [];
+    for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));
+    return out;
+  }
+
+  function render() {
+    const VF = Vex.Flow;
+    const chart = getActiveChart();
+    const shift = noteNameToSemitone(activeKey) - noteNameToSemitone(chart.key);
+    const instrShift = -INSTR_CONFIGS[activeInstr].offset;
+    const totalShift = shift + instrShift;
+
+    titleEl.textContent = chart.title;
+    const instrLabel = INSTR_CONFIGS[activeInstr].display;
+    subtitleEl.textContent = INSTR_CONFIGS[activeInstr].offset === 0
+      ? `Concert ${activeKey}`
+      : `Concert ${activeKey} — written for ${instrLabel} instruments`;
+
+    // Build rows, one per section-chunk, tagged with an optional label
+    // only on the first row of that section.
+    const rows = [];
+    chart.sections.forEach((section) => {
+      const expanded = expandMeasures(section.measures);
+      const lineChunks = chunk(expanded, MEASURES_PER_LINE);
+      lineChunks.forEach((measures, idx) => {
+        rows.push({ label: idx === 0 ? section.label : null, measures });
+      });
+    });
+
+    const width = LEFT_MARGIN * 2 + MEASURES_PER_LINE * MEASURE_WIDTH;
+    const height = TOP_MARGIN + rows.length * LINE_HEIGHT + 20;
+
+    staffWrapEl.innerHTML = "";
+    const renderer = new VF.Renderer(staffWrapEl, VF.Renderer.Backends.SVG);
+    renderer.resize(width, height);
+    const context = renderer.getContext();
+
+    rows.forEach((row, rowIdx) => {
+      const y = TOP_MARGIN + rowIdx * LINE_HEIGHT;
+
+      if (row.label) {
+        context.save();
+        context.setFont("PT Serif, serif", 15, "bold");
+        context.fillText(row.label, LEFT_MARGIN, y - 12);
+        context.restore();
+      }
+
+      let x = LEFT_MARGIN;
+      row.measures.forEach((measureChords, mIdx) => {
+        const stave = new VF.Stave(x, y, MEASURE_WIDTH);
+        if (mIdx > 0) stave.setBegBarType(VF.Barline.type.NONE);
+        const isVeryLastMeasure =
+          rowIdx === rows.length - 1 && mIdx === row.measures.length - 1;
+        if (isVeryLastMeasure) stave.setEndBarType(VF.Barline.type.END);
+        stave.setContext(context).draw();
+
+        // Split the measure across 1 or 2 chord slots (e.g. "Bb6|G7").
+        const chords = (measureChords || "").split("|");
+        const transposed = chords.map((c) => transposeChordSymbol(c.trim(), totalShift));
+
+        context.save();
+        context.setFont("PT Serif, serif", 15, "bold");
+        if (transposed.length === 1) {
+          context.fillText(transposed[0], x + MEASURE_WIDTH / 2 - 14, y + 22);
+        } else {
+          const slotW = MEASURE_WIDTH / transposed.length;
+          transposed.forEach((txt, i) => {
+            context.fillText(txt, x + slotW * i + slotW / 2 - 14, y + 22);
+          });
+        }
+        context.restore();
+
+        x += MEASURE_WIDTH;
+      });
+    });
+  }
+
+  /* =========================================================
+     Init
+  ========================================================= */
+  buildChartGrid();
+  buildKeyGrid();
+  buildInstrGrid();
+  render();
+
+  // Re-render if the panel becomes visible after being hidden on
+  // load (VexFlow needs real layout dimensions to measure text).
+  const chartsAppEl = document.getElementById("chartsApp");
+  const observer = new MutationObserver(() => {
+    if (!chartsAppEl.classList.contains("trainer-app--hidden")) render();
+  });
+  observer.observe(chartsAppEl, { attributes: true, attributeFilter: ["class"] });
+})();
+</script>
+
+<!-- ============================================================
      SWITCHER LOGIC — the only new behavioral code added to make
      the dropdown work. Just toggles which container is visible;
      it doesn't touch either app's own state/variables/functions.
@@ -9974,7 +11624,8 @@ const SaxSynth = (() => {
     scaleTrainerApp: document.getElementById("scaleTrainerApp"),
     chordTrainerApp: document.getElementById("chordTrainerApp"),
     intervalTrainerApp: document.getElementById("intervalTrainerApp"),
-    twoFiveOneApp: document.getElementById("twoFiveOneApp")
+    twoFiveOneApp: document.getElementById("twoFiveOneApp"),
+    chartsApp: document.getElementById("chartsApp")
   };
 
   function showApp(id) {
@@ -9983,12 +11634,24 @@ const SaxSynth = (() => {
     });
   }
 
+  // Restore the last-used trainer (if any was saved and is still a real
+  // option) before the very first render, so the app opens straight back
+  // into whichever trainer the person was last using.
+  try {
+    var savedApp = localStorage.getItem("jt-active-app");
+    if (savedApp && panels.hasOwnProperty(savedApp)) {
+      select.value = savedApp;
+    }
+  } catch (e) { /* localStorage unavailable — just use the markup default */ }
+
   select.addEventListener("change", function () {
     showApp(select.value);
+    try { localStorage.setItem("jt-active-app", select.value); }
+    catch (e) { /* localStorage unavailable — selection just won't persist */ }
   });
 
-  // Default on load: Scale Trainer (already reflected in the markup above,
-  // this just keeps the <select> and the visible panel in sync).
+  // Default on load: reflects either the markup default or the restored
+  // value set above, keeping the <select> and the visible panel in sync.
   showApp(select.value);
 })();
 
@@ -10021,6 +11684,45 @@ const SaxSynth = (() => {
 
   select.addEventListener("change", syncActiveTab);
   syncActiveTab();
+})();
+
+/* =========================================================
+   Theme toggle wiring. The actual attribute is applied as early
+   as possible by the inline script in <head> (before first paint,
+   to avoid a flash of the wrong theme on reload) — this just wires
+   up the button to flip it after load and remember the choice.
+========================================================= */
+(function () {
+  "use strict";
+  var toggle = document.getElementById("themeToggle");
+  if (!toggle) return;
+
+  function isLight() {
+    return document.documentElement.getAttribute("data-theme") === "light";
+  }
+
+  function syncButtonState() {
+    var light = isLight();
+    toggle.setAttribute("aria-pressed", light ? "true" : "false");
+    var label = light ? "Switch to dark mode" : "Switch to light mode";
+    toggle.setAttribute("aria-label", label);
+    toggle.setAttribute("title", label);
+  }
+
+  toggle.addEventListener("click", function () {
+    var next = isLight() ? "dark" : "light";
+    if (next === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+    try { localStorage.setItem("jt-theme", next); }
+    catch (e) { /* localStorage unavailable (e.g. private mode) — theme just won't persist */ }
+    if (window.__applyBrandLogo) window.__applyBrandLogo();
+    syncButtonState();
+  });
+
+  syncButtonState();
 })();
 
 /* =========================================================
@@ -10076,14 +11778,233 @@ const SaxSynth = (() => {
 <script>
   // The brand logo used to be pasted as a base64 data URI directly into
   // every <img> tag that needed it (4 copies, ~29.6KB each = ~118KB of
-  // pure duplication). It's now defined once here and applied to every
-  // element carrying the shared "brand-logo" class instead.
+  // pure duplication). It's defined once here per theme and applied to
+  // every element carrying the shared "brand-logo" class instead.
+  //
+  // Two variants: the original (opaque white background) for dark mode,
+  // and a second copy with the same badge design on a background
+  // color-matched exactly to the light theme's --jt-bg (#faf6ee), so it
+  // blends in with no visible edge on either theme.
   (function() {
-    const LOGO_DATA_URI = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAEYARgDASIAAhEBAxEB/8QAHQABAAMAAwEBAQAAAAAAAAAAAAYHCAMEBQkCAf/EAFgQAAIBAwQBAwEEBQUIChEFAAECAwQFEQAGBxIhCBMxIhQyQVEVFiNhgSQzQlJxCRdicpGSobQYJic3Q2N2gqLBJTQ4U1ZXc4OElJWlscLS09QoWGeTsv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABoRAQEBAQEBAQAAAAAAAAAAAAABESExQWH/2gAMAwEAAhEDEQA/AMu6aaa2yaaaaBpppoGmmmgaaaaBppqXcf8AGm+t++8209t1dxhh7CSoysUAYdcp7shVO+HU9M9sHOMedBEdNaPpPTptbakrScucqWKztFG9Q1tt86momgCnq6GUBye6sOqwv264Byfp4f1r9M2yPp27si774udF/MVt1crS1ff73dX+n6FdlGaf5Qf4+mqztqUUXHXINdRwVtFsTdFTS1EaywzQ2md0kRhlWVgmCCCCCPnVzT+rK922KC37H2Ftfb9ogjIWidXlCOWZmK+0YlUHsDjrnOTk58RKt9THMtRWTzxbphpI5JGdIIbbTFIgTkIpeNmwPgdmJ8eST506PI2/wNy9fKN6ui2NcYo0kMZFc8dG+QAchJ2RiPI+oDGcjOQdel/sbeaf/Az/AN6Uf/3dRy8cwcpXW5S19Vv/AHFHNLjstLXPTRDAAHWOIqi+B5wBk5J8knXU/vn8lf8AjD3d/wC2qj/69OiRXj0/cxWq2y19Vsirkhix2WlqIKmU5IA6xxOzt5PnAOBknwCdRet465BoaOetrdibopqWnjaWaaa0zokaKMszMUwAACST8a9Gz8wcpWq5RV9Lv/cUk0Weq1Vc9TEcgg9o5SyN4PjIODgjyAdSii9THMtPWQTy7phq445Fd4JrbTBJQDkoxSNWwfg9WB8+CD506Ke01on/AGV+5bp/IN4bH2jfbHL/ANtUHsSJ72PKeZHkUYcK3lD93xg4IfrX6Zt7/TuLZF32Pc63+frbU5alpOn3eip9P1qiqcU/y5/x9BnbTWj6v06bW3XKsnEfKlivDSxpULbbhOoqIYCo7O5iBcHuyjq0Kde2Ccj6qe5A4031sL2W3Zturt0M3UR1GVlgLHthPdjLJ3wjHpntgZxjzpoiOmmmiGmmmgaaaaBpppoGmmmgaaaaBpppoGmmmgaaaaBppr19pbZ3Bu28x2fbVoq7pXPg+1Txluilgvdz8IgLKC7EKM+SNB5GrQ4n4J5A5Itv6Ws9JSUFpPcRV9xmMcUzqQCqBVZ28k/UF65Rh2yMasq37K4p4Mo5bnyTcbdvHe0Ucog25TMJqVSwT2/cVk+k9XDdpQBhiUR2RSa15o5w3lybO1PWT/oqxjsqWujlcRSL7ndTMc/tnHVPJAUFcqqknJU5/wBwDiH/APljc6f4q2yLP+fG2Y5P+Pw8X/BnUX3x6kuVt0RNTpeobBSvGqPFZ4jASVbt3ErFpVJ8A9XAIGMeTmnvy/fnH78fOmg7crXG7VlXWymqr6li9TVzsWlckklpHbyfJySx/fqVRcWb4l45k5C/RHTbsaCQVBnj7SKX6ZCZ7YDHzkD41tH0jXG37j9PlsoXpICtKJrdWQhB1kwSPqA+e0bLnPznXPsXYD23jzefE9WHlt3eoFrkk8g0tSrNGM/mj9wf8X9+s6Y+eWmuWqglpaqalnXpNDI0ci/1WU4I/gQdcWtIa3JwjbeAuQds22xUG3LJX3q32qA3Bf0U0EgYKquxk6qGJf8AEMSdYb1qP+5505bdW7qo5IShp4x/zpHP/wAupVj8+p7bvA239qXWh2pTUFPvKlqYovs8FXUFosupfKFun3M/I8Z/PWXtTfnuoFVzVvGYHI/TFQoP+K5X/q14WxrFLufedm29EvZrjWxUx/crMAx/gMn+GkFxbu4Etti9PtFyRUbhq6S5NQw1E1DNCrxyvMwCIrAgp4Zc57fB1BL3w7vq08d0m/qi30z2Kppo6kzLUoHhSQgJ2RiGyey+FDfOtc+rLZ26t27J29tHaNokqKBrjF9ueN0UU8SjqhILAkAt28A46f2aivrnusFg4o29sqhIRKupQdAcH2KdBgY/xjH/AJNTRjWiqqmhrIK2iqJqaqp5Flhmhco8bqcqysPIIIBBHwdW3sf1JcrbXiWne9Q3+lSNkSK8RGcgs3buZVKysR5A7OQAcY8DFPqrMwVFZmJwAoySfyA1ryj9JNvuPGlpka8VVq3aaYS1RkHu0zO31e2yeCpUEL2U/gT1OrREaRvTvy3Kxq4ZuLNxvG4CxSoLbI/UhDkqIwFWNSRiDs0hALk9hBuZeB97caRTXOrihuu30kCi50h8IGZlQSxn6oycLk/UgLqock6jvKPF+8uN65Kfc9s9qCZytPWwP7lPOR/Vf8D+PVgrY84xr3OF+cN5cZTrT0c/6VsZ6q9rrJXMUa+53YwnP7Fz2fyAVJbLKxAwFX6a1BLsjiDnWBLjsG7Umyd5S06+9t6RFSmeRY5PpjQBc56AmSLsAi9mjDsdZ23btncG0rzJZ9y2irtdcmT7VRGV7qGK90Pw6EqwDqSpx4J1R5GmmmiGmmmgaaaaBpppoGmmmgaaaaBppq0OBeI63ke5VFxuNV+h9oWvMl2u0jBFVVHZo42b6e/XyWP0op7NnKqwdThfh/dvKNyX9E032WzRVCw111mx7VP47EKuQZXxj6V+Cydiobtq0N48ubN4rs1Vsvgal9quNQi3LccypUfaTGqjMRfsJMnuM9VjXLmNT3DiOc0c3fbLa3HvFyfoDYVJTtRBYY+ktehOWZmYd0RjnxkM4ZzISXKrRuormraqprqyetraiapqqiRpZppnLvI7HLMzHySSSST8nV8+iXYu3t377ulw3DSw16Wanjlp6SZQ0byOzAOyn7wXr4B8ZIP4DVAasn037/PHfKdvutRKyWuq/kdxH4CJyPr/AOYwVv7Afz0o2pQbq2NyheN28W3GzSd7O3sT0tZEqiVB9PuxYJ69TjB8EZQj58YH5Q2jW7E35dNrXDJejnKxSEY96I+Ucf2qQf3HI/DWsvUpR1HHfJu2ecrFGZKYSJQ3tIviWJhhW/5yZXP9ZY9dH1sbLpN0bHtfKFgCVBpIUWokjGfdpJPMb/8ANZv8jn8tSK8T+587i9u4bm2nLJ4mjjuECk/ip9uTH8DH/k1qXa9/pb5+kIo+qVltrJKKriz5R1OQfzwylWH7m/cdfPf0w7j/AFY5x23Wu6pBVVH2Gck4HSYdB/0ih/hrTW/9z/3qfVFQ3Wtn9nbe8qCOCvLeEiqIj0WYn4HUFAT/AFWJ/DS+jNHqk25+rPOW4qVEVIKyYV8AAx9Mw7H/AKfcfw1WOtF+uO97M3FumxXDbW4rdda6Gmkpq1aKQSqqhg0ZMi5UnLOMZz+7WdNaiGtef3PCnX7HvKr/AB9ykiz/AGCU/wDWNZD1ZnDXNW6OK6CvorBb7NVxV8yzTGuhkZgVXAClJFAHz8g/OpREeRan7ZyFuWqzn3bvVtn/AM8+rZ9D23P0zzSt0kjDwWWikqTkfEj/ALNP9DOf+bqjq6plrK2orJyDLPK0r4GBliScfu86uP0zczWnic3WK5bbnuIuckZeqp51WSJEBwgRhhvLMc9h/Zp8GoNu8l7ivvqZvWwqCOhfbloou9TK0J90TBVz1ftj78gGCD4U6zb64dxfpnmhrVE6tBZaKOmGD8SP+0f/AEMg/hqZ+k3kfY9s3BvTcW8Nw01tvl+rvdRalWA9rLOf2mOg+p8YJz9I1nDfd8m3PvW87glLM9wrpagDHkKzEquP3DA/hqQWh6POP/105ThuVbT+5aLD1rJ+y5WSbP7FPjB+oFv7E/fq5/WPduW7Pd7Td9oLdqDb9shMs1dQS9gZmPn3kGf2aqBjuCuSde9sK3JwJ6Y6q9VVJ3vUlP8AbapOmSamUBY42wPuplAf7GP46zZfvUNyNf8Aj24bOvVZSVcdcAklcIBHUe3nLRnphCpAA+7nGck509Ed5X5W3byYtqG55qVhbImSMU0RjEjMfqkcZI7EBR4AHjwBnUE001pHNRVVTQ1kFbRVE1NVU8iywzQuUeN1OVZWHkEEAgj4OtH7O5c2bypZqXZfPNL7tcKh1tu44VSn+zGRWGZSnUR4PQZ6tG2EMijoXOatduntlyqLXU3SCgqpaCkdI6mpSFmihZ/uh2AwpP4Z+dFT/m/hndPFVZC9zMNws9XIyUlyplboSCcJID/NyFR265IPnqzdWxWurt4Q5mjtlHNsLk4Tbg2Jco1ppEqWaV7cAAqNH/S9teq/QvlCoePDAh/C564jreOLlT3K21X6Y2hdMSWm7RsHVlYdljkZfp79fIYfS6jsuMMqhV+mmmiGmmmgaaaaBpppoGmmvd2DtW7b33hbtrWNIWr6+QpGZpOiIFUs7sfyVVZjgEnGACcAhM/TrxHW8r7qlp2qvsVjtvtyXSpVh7oVy3SONT/Tfo31EdVAJOThW931Ecp01ziHGOwqeG07Eskhp0jpZAwuLxsf2rOpPaPsCy+T3J9xiWICSLn3eVp4+2RR8I8cXGELTxsm6q6ki6GrnKqroX7E5YhvcXz1HSLthXQQP008YU3KG+2oLlcYqW2UEYqauJZQKipXOOkY+cZ+8/8ARBH4kan6rwtrcV753Nsm5bxs1lkqbVb/ALxH85Pj7/tJjL9f6WP7Bk5AhOvpbvCyC/8AE902pxpfrfaJqeI0MD0Tq0dOyYDQErkxkj6SfvLnPzr5x7ksd123fKqx3uhlobhSP7c0MgwVP/wII8gjwQQRpKPO0001Ubb9OO6bPy/wjXca7mqQ9yo6U0Uis37SSnwPanTPklD1BP4FRn517W76a0cNemGt2lufcSXp3oqmhoBJCInqGl7dI0j7Meqdhk5OAPw8awna7hX2uvhuFsramhrIG7RVFPK0ckZ/NWUgg/2a5L1d7re65q+83OtuVWwAaernaaQgfALMSdTF11I5JIpElhcxyxsHjcfKsDkEfvB869DcF+vm4awVl+vNwutSAQstZUvMyg/gCxOB+4a/m37DfNw1j0Vgs1xu1UkZleGhpXndUBALFUBIGWAz+ZH56vKyemuSy2Ebl5d3hbtmW1JBmlVlnqJQvcvGGDdBIyJlAnuk5+7kdTRnzXo7fsN83DWPRWCzXG7VSRmV4aGled1QEAsVQEgZYDP5kfnq/qvffpv2NKsezuN5t51kcaU8lZdnYU86FQzShZg+JOwAOIU+X6kL4bzrx6rOQHtstq23adu7boUxHQ/ZaQvLSQqR0jXuxiOFAQ/swMZwF8YCDbd4O5av3v8A2HYl3h9jr3+3otFntnHX3ynf4OeuceM4yM+v/sbeaf8AwM/96Uf/AN3Xkbi5x5av3sfbt93eH2O3T7A60We2M9vYCd/gY7Zx5xjJz5H98/kr/wAYe7v/AG1Uf/Xp0SK8en7mK1W2WvqtkVckMWOy0tRBUynJAHWOJ2dvJ84BwMk+ATqGbg2du/b1Glbf9q3200ryCJJq63ywIzkEhQzqAThScfuP5a9yz8wcpWq5RV9Lv/cUk0Weq1Vc9TEcgg9o5SyN4PjIODgjyAdTTb/qj5etlY89bdrdeo2jKCCut8aopyD3BgEbZ8EeWI8nxnBDopLXJTTS01VDUwOUmhkWWNh8qykEH+BA1oX+/RxBu76ORuGKSKZ/5TU3CyOqT1NWfvM3X2nCMWdiGlfz1z2P1DmreFOLt/1k83D3J9uSqmkZaax3bujs4PdxGWAm9tYz4PtyeUOXPkq0ejxf6tLtSKlt5FtKXelI6tcKNFjnx/hxeEfP+D0wPwOqj9Qd92LuDkSet49tFPb7P7KBmhgaBaiU+Xf2zgJ5PXAAz1J85zryeQONN9bC9lt2bbq7dDN1EdRlZYCx7YT3Yyyd8Ix6Z7YGcY86iOpgaaatDgHh298p336fcobBSuPt1wK/x9uPPhpCP4KPJ/AGjqcFcTX7lPcgpaINSWemYG4XF0ykS/PRP60hHwPw+T4+dz3Cy8d8YcO1trraCmp9q0lKwqoZF7tVFhg9vxkkc4H55xjGBj1+PqHbVgoDtPaNFHDbrR+xmaLyqzeCVLf05POWP4ZGfJxrwd4cdHkHdEFRvSXvtq2OWobJG30VUv8A3+oI+8PkLGPGPvE5K6zbqvnzd9t3QWebd1Ft250W15654qSonBdEySVjMmPqwPp7fBIx86sjgXlyisFuqOPOQ6X9MbAumY5oZFLtb2Y59yPH1dO31FV+pWHdMMCH1h6h997I2Bx3Pab9bqS5CvpmpqOxhQFnUDHkD7ka+Pq/DA6+ca+dUjBpGZUVASSFXOF/cM+dWdRZ3qK4jreKN1Q061X22x3L3JLXUsw90qhXvHIo/pp3X6gOrAgjByq1frR/AW8rTyDsis4R5HuMJWojVNq11XF3NJUBWVED9gcqSvtr47DvF2wyIaN39tW7bI3hcdrXxIVr6CQJIYZO6OGUMjqfyZWVhkAjOCAcgUeFpppohpppoGmmmga1Bt2jqPTzwPPu6pT7JyFuzrS0FNV08Rkt8IYsW6k9vuYds5AdoFdPpOYB6VeO6Deu96i87hmhp9tbZjS4XF5/a9qQhiyRSe4cCNgkjOSCOsbKevYER3n3kOTk/kmr3GkE1PQLGlLbqeXr7kcCZI7FR95mZ3Iy2C/UMQAdFQirnrLjWVNbVTT1dTKzT1E8rF3dmb6ndj5JLN5J+Sf36/VquNwtVdHX2uuqqGriz7c9NK0ciZGDhlIIyCR/HW6fTDxOdh8Y1t3ulnjrdyXukLzUc3UYh6kx0p7eB2zls+Mtg/d1iXe1tu1q3VcKO+WM2Kv95pJKD2vbWAMSQqD46f1SPBAGNTdEk4X5R3BxjugXS2SNUUU5C19C7kJUp/1OMnDfh+8Eg615A2dsr1H8d0+5tsVcMF6hjK01Sww8bgZNNUAecZP78Z7LkH6sG6m3D3JW4eMt0JeLLL7tPJha2hdiIqqMH4P5MPOG+R+8EgrBG9z2K7bZvtXY75Qy0VwpH6TQyDyD+BH4EEeQR4III15urQ9RfK0fK266W40llS2UNFB7NP7iKamQE5Jkdc+Ac9VBwMk/J8VrRUtTXVkFFRU81TVVEixQwwoXeR2OFVVHkkkgAD5OqOHV5cT8DfpPav8AfC5Ku/6r7KSnefsG61k6YAjdVKMFRi30+GZ8AKhDq2pptnjva3p+sNHyPybNDdt0tH2s23ouuIqoec98kOUBQmTHSMk9fcYxHVG8t8mbp5Ov0V13LUQhaeP26WjplZKenBx2KKSTliAWYkk+BnCqBBbe8PUFadoWgbO4Gs0Nis8ckjy3Kpg9yaaUyD64xIzZBVQO0wZurBQqdBrPl4ulzvNyluV4uNXca6bHu1NVM0sr4AUdmYknAAAyfgAa6emqGmmmiGmmmgaaaaBpppoLt459SW9tvUclm3THDvWxTRvFNS3R+0zIwfsvvEMWDFxkSCT6VCjqNSK98P8AHnJlrN64Iv0MdyjjMtXtq5VJSVFWJPEffLg92ClmZoi0hxIoXBzhr0ds3y7bav1HfbFXzUFyopPcgniPlT8EYPgggkFSCCCQQQSNMVxXi13OzXKW23i3Vduroce7TVULRSpkBh2VgCMggjI+CDqe8S8t7s2VQVG2aK/SW+x3OVFqJhB70tAGYCSanGRh+ufHn4BAz51cWzrls31MWal25vmb9Dci22ndKO6Uqov6QjCsfKEYfqfraIdT4ZoyqtIFzvyLsvcGwd1VO29yUnsVcP1I6kmKojJPWWNsDshwfPgggggMCBPRvayb22rbqS1bG4uWn3HcGpVljWCfvBSxN5NTVTDPXJPYjy7k/HnOv5zXyzbeJNpI1wqUvG5alCaSjGI/cb49xlGfbiB/tJxgEnJ1jvgrmu98U012o6G10VypbgncJN9DRTgYV+wGWUfih/gV85gm4rzf957pnut0qKq63e4TAeFLu7HwqIo+B8AKo/cBqYa/m89z3zeG46rcG4q5624VTZdz4VF/BEX+ig+AB/8AHJ1+trbU3Lumokp9t2G5XaSMAyCkp2kEYPwWIGF/jrQ3C/pSuV09i8cjzS2yjOHW1U7j7RKP+MceIx+4Zb96katDcvMmxOORT7A4t24m4rur+3FbbQv7GN/g95FDF5PHkDsfB7EHV0YirqK/bVvyRVtLcrJd6ORZUWVHp54WByrrnDA5GQw/LI1pPcEMnqF9Pabnp6KGt5G2tIIK0U0CrPW0+ScBFf4ZW9wfT5kilWNR2Opp61LPSXfg62brvNsitu4qSanCR9w7xmXAlg7j7wHk/llM6zJwFyJJxjyRSbjeGaooHjeluMEPXvLA+CepYfKsqOBlc9OvYAk6eiAaauH1Vcd0Gyt709529NDUba3NG9wtzw+17UZLBnij9s4Mah42QgAdZFUdupJp7VDTTTRDTTVlemfZMm+uYbNbnhhloKGQXG4iaNZEaCJlJRkYjsHYpGR5x7mSCAdBP96/7j3put2y4/5Nu/e+K684+iemoxjrC33JEyOqFHDKSaoZ1RG17vJYNxW+9xUlJWS0NQlQkFXGXidlOQGUEZGR+epn6kN3frpzNuG7Q1HvUMNQaKhK1XvxezD9AaNvgI5DS4XxmQ+T8mP3jYG97Pbo7lc9pXqmoZI1lWqejf2urDIPcDqPH4E50Vcm5fVjver3Ra7nYqGltlupoAtXbJcTx1Tk5cl+oYDwAuMY/HOSNXLZty8R+pTbyWa9Ui0O4I0JSmkkVKynI+Wglx+0T8SMfgOyjxrCIIIBByD8HXJTTz01RHU008sE8TB45YnKOjA5DKw8gg/iNTDVsc38C7t41eW4ojXnboJIuNPGQYB+AmTyU/xvKn8wTjVR60Ts71V7stuyrhZNw0MN6uP2ZorfcXwGViMD31xiQD5z4Jxg5yTrPDszuzuQWY5JAA8/2DwP4aQfnWq+J7Lt/wBP3Hn98rkS19t5XLuljtTyD7QkZQeOpH7Fz2PuOexRCq4Ds0bRL0xbBtlLba/mffUdXTbe21irtqgrGK+pjJIKszKW6uqKq+A8jBe30upq/l7flz5I35XbpuUf2f3+sdNSrK0iU0KjCxqW/ixwACzM2BnGg8jdu5twbtvMl43Ld6u6Vz5Hu1EhbopYt0QfCICzEIoCjPgDXkaaaqGmmmgaaaaBpppoGmmmga5I4ZpIZZkido4evuOFJCZOBk/hk+NX56UOFqved1XdG47Qv6s08gEZqiQK04bsETr9aj6QX7KAfA7EELtS3bU2xbrLLZaDb1qprZKnty0kVIixSL58MoGGHk/P56lq4+Vemrv9ZeytvbN5ShG3Y6ejguVEtVLQQoVWnfsykqAAoRuuQATghvABXVIaoa1XxPetv+oHjz+9ryJdOu8rb3ex3V4x9oeMIPPYn9s46n3EPUugVsl1aRcqa5qKqqaGsgraKompqqnkWWGaFyjxupyrKw8gggEEfB0Hb3NY7ttq/VlivtBNQXKik9ueCUeVPyDkeCCCCGBIIIIJBB1bnooFnPO9F+lBGZvsU/2D3MY9/A+M/wBLp7mNTPdaxeovhmPclqpauXkLZ1PHDcqaKmjLXKN/l1ZQuc9JJFRfKt7qBD3Rjme31lXbq6CvoKmalqqeQSQzROVeNwchgR5BB1PRvjljZPLPIe8J7Au46LbWwAid3omLVdZkDsrDwfnsuMhcYyH+B0rjeuGfTdZnoLbTR1F+kiHaCJllr6n8jLJ/waE+cHA+Sqk+NZvuXqX5brbAtpN8p6dvb9t6yClRKiQfmW+FP71CnVQVE89TUSVFTNLPNIxeSSVy7ux+SSfJJ/M6Yan/ADRy7urlK6pLeHjo7ZTsTSW2nJ9qL8OzE+XfHjscfuAydV5qyeJeFN9cjypPa7d9htJbD3OtBjgx+PTxmQ/P3QRnwSNXPyzwdxhxtwxcjXX1JN1SRq9FV1c3R55FYExwwKT9JGR/SIzksBpo8PYFfLy16Xb7x3Kv23c+0ulws6PJI0s1OhPhFDM0jqhmhC9egEkA8HyM16sX037u/Uvmbb12mqPZoZqgUVcWqvYi9mb6C0jfBRCVlw3jMY8j5Hb9Uey4dj8zXe30NJ9ltdd1uFAgMYURy57BVQAIiyiVFUgEKg+fBNFX6aaaIa0r6fFreO/Ttv7lqnpf+ydR7dutcklMFaJe6xmeORgwdPdmBKY6lqbBP9XNWtE+ov8A2o8AcW8cp9E0lO14uFNVeKymmZe3Vl8FE71FQoDLn9kBnKtlVUNtupt1HuG3Vd3pJKy3w1UclVTxuFaWMMCygkEeRka+lvGHIuz+Q7MK3a1zjlMaj3qNwEqKf8MPH8gfhkZU/gTr5ha79gvN2sF2gutkuNTb66Bu0c9PIUdf3ZHyD+IPgjwdSzR9BuQouKK7ckNl39smOGtuUwp6KuqbT2FW7HAVKmEMVJP9F2RvjxqLbp9J/GdzZ2s1Td7FMV+iOGp96IfvKyguf88ai3CfqspawQWbkuNKSoOFS708Z9pz+Huxj7h/wl+nz8KBnX59Z2yUudqg5ftG84/ZpYIYIIBJmORWf6Wp5I/xJcnBznyewAxqKy/yPYKLau+Lttygu36Xht1Qaf7WIfaEjr4fC9mxhsr8+cZ1+uNNp1u+d+WfadA/tzXGoEbS4B9mMAtJJgsobqis3XIJ64HkjUed2kdndizMcsxOST+Z1of0t0FFtDjze3Nte1I9RZ6eS32dJ4zKqVbIvllC9h2aWCMMrD6XlDYBzrSPO9Vu6qCiltfDm1HhG2tpxxpMVjiLz1wVg7s6eCVDsGwEPutL2BwuKH1zVtVU11ZPW1tRNU1VRI0s00zl3kdjlmZj5JJJJJ+Trh0DTTTRDTTTQNNNNA16+09vXLc95jtdsWASNhpJqiZYoYELKvuSO3hVDMoz+JYAZJAP42nYLtuncdFt+x0j1dxrZfbhiX8TjJJP4KACST4ABOtwR7a2l6duCa25VFBRXe5KYZp3nRSa6vDgwBe3kJE+WUDyoVn+9kmWqh9k9O/FtBaaPYO6NwI/Id2pZaqnnp6lsxBfP7OLIVoxg/fHZ8SFSuMLKOCfTRZtj3Nb/umqp7/eIJO1GixkU9MQfpkAby8nwckYU/AJAbUA9Fi3zeHLO5uRbxVxVdWYDDVzSkmTtKVKKi4wq4iwMH6QgUAA62BqK/igKMKAB+Q1Aea+U7Fxft4V9x61NfOrfYqEShGnZR+fnC5KgkA4znGAcTivrKS30U9dXVMNLSwRtJNNM4RI0UZLMT4AAGc6+ZHMe7G3tyXfdxJPPLSVNW4ohMxylOGPtrgk9fBz1HgFjpIP1zFvy48j76qty3BfbUxpBSw4GYoUz1UkfJyWYn82OMDxqHaaa0yaaaaCc8G8hVvGfIdFuKnHekfFNcoREHaWkZ1MirkjDjqGU5H1KM5UkGUeqrjug2VvenvO3poajbW5o3uFueD2vajJYM8UftnBjUPGyEADrIqjt1JNPa0ftKqqeVPSTuDbFZUTC5bAkS50k0jnpLTBJSI2Y9mYrGKhVUBAOsAzgNoqgNt2mpv24LfZKOSniqa+oSmheok6Rh3YKOzYOBkj8DrbvEHpf2htURXLdjJua7LhhHKmKOE/ujP84fwy+QfnqDrCsEssEyTwyNHLGwdHU4KsDkEauy8+qXluvp44qWvtVqZFCtJR0Csz4/E+6XGT+4D92NSjZ28rbvu5RG17VvNm2xSdOor/ALK1ZUKMeAkR6Rpj4yS/j8BqmLxwXxLars125Q5KrbpdZfMzXW7xU/u48gBT+0/PAD/2DWVdxck8gbhEi3jeV9q4pPvwtWusR/8ANghR/k1E9MNe7yDRWS3b3vNFtuvS4WaKrf7FULkhoicqMnycA9c/jjV2c3f7oHpu2HyTH+3udnzZby6/ymc4+lZaib7y/VGHCuD5qx585fO2tE+nT/bdwBylxy/1zR063i301L5rKmZV7dVXyXTvT06kKuf2hGcsuKM7aaaaI9fZVl/WTeVk279p+y/pS4QUXv8ATv7XuyKnbrkdsds4yM4+Rq2/XDev0pzxU0P2b2f0Pb6ai79+3vdlNR2xgdf5/rjz93OfOBHfSnbaK6+oLadLXw+9ClRLUqvYriSGCSWNsgg+HRTj4OMHIyNeR6gLnW3Xm3edVcJvemjvFRTK3QLiOFzFGuFA+ERRn5OMnJJOn1Vn8Y+mCt3xxnbN2Rbtjt9VXpI6UktCXTqJGVT3DgjIXP3T8687cPpT5Vtql6CKz3ofgtJWhG/j7wQZ/idWlxPdfUfsbblss1XxpR3ux0sCpTolZTw1Cx4+leySEeP8JC35nV87N3dWX3ENz2huHbtXjylbTq8ROPPWSMsuP8brn8tZ2j54bg4q5JsLSfpTZF9iSMZeaOjaWJR++RAV/wBOo7Jd7ytlO3pLlXC2JUe/9haZvaWUAjt0zgNgkZxr6T7gquTbUZKm1Wrbm54QCVpVnkts/wA+AGf3Uc4/ElNYn9We77ruzkyJbvtyq29U22hjppKGolSR1cszluyfSykMuCPnVl0U/rR/qhmj2fw9xtxMlLDSVlPRrdbrTEtI8M5VlJEnYoQ0slWSATjquOq4zT3DW2v1v5V21t16L7bT1dwi+1we77femQ95/qyCMRK58HPjx5xqXervcv6yc8Xz2q37VSWv27bT/sunte0v7VPgFsTtN5Oc58ErjVFR6aaaIaaaaBpppoLH4h4X3ryhS1lbt1LfT0VI/tPVV05jjaTAJReqsxIBB+7jyPOvW3x6c+VNqQCpeyxXmn7BWltEpn6knAyhVZMfmeuB+JGrd/ufNlviRbj3A9XNFY5SlJHTeCk1QuGMn5gopA8eD7h+evjWes2qpv0y8LU3F9llr7sKWr3RXDrUVEeWWnizkQxk/h+LEAZOB5Cg6j/qk4h3/wAn7psP6GvFDHt6nQRy08zlWp5WY95+uMSfT1AHYEYwAOzHWhNNTVRTjLj3avHVi/RO2LctOrhTU1DnvNUuB96Rj8/JIAwoycADxryecuU7bxVt6ju1wtlXcTV1QgSKD6eo+WZnIwMeAB8kkfvIsHXWudBQXShlobnRU1bSSjEkFREskbj8irAg6D5t818q7h5P3JLXXGaWmtaNihtiy5ip08fuHZzjJYjOfjAAAr/WuPV3wbtWy7RruQ9rQpZ3pHhFZb4VC00iySLGGjUfzbZdcgfSQPAB+cj63ENNNNENNNNA1cPo83VHtfnO1pUPDHS3mN7VK7xsxBkKtEF6/BaZIlyQQAxzj5FPa7lluVbZrzRXi2zexXUNRHU00vUN0kRgythgQcEA4II0VKOcdqx7K5a3JtqBIY6WlrC9LHFIziOCQCWJOz/USsboDnPkHyfk8vD/ABduPlK611u25PbYJKGJZZnrZmjUKxIGOqsT5H5flqyvXFS01bvfbW9bTTw/ofcNiilgrEQIat1YsWZTh8iKSnGWA8YH9Egfj0H3U0XM1RbST0uNqmT/AJyMjj/QG1Pgk9k9G95lRWvW+KCkYEdko6F5wf3dmZMf24OplS+lHjCy0q1m4tzXmVU/nHlqoaaA/wDQyP8AO1Tvqi3vyLYuZ9w2im3hfqahhkSSkpqeukhjCPGjgdVIBGSfnXreqrlrZXIuyNu0Fjqqupu1HOs1QzUzJGoaIh17Ngk9uvwMePnU6Jvz3wxxfZ+CLrufYtsp/tFN7MyV8dfLUK8YlVXwWdlxgnOB+Gqn9E14qbZz7bqKBIWju1HU0c5cElUWMzgrgjB7QIPOfBPjOCPb2NzHtC2+mG4cc30XOa6Tw1lPTrT04ZEEhLRsWZhgBm84yfHxqseALlW2nm3ZtVb5vZme8U9MzdQ2Y5nEUi4II8o7DPyM5GDg6o8PkKz023t/bisFE80lLbLpU0cLzEF2SOVkUsQACcKM4A8/hpqZ+qy20Vq9QW7KWgh9mF6iKpZexbMk0EcsjZJJ8u7HHwM4GBgaaqJR6F7PTXPnNa2d5lktNrqKyAIQAzsUgIbIOR1nc+MeQPOMg1DdL8943zU7pu1LC8lZc2uFVBCCqEvKXdUySQPJAyTj9+rv9AH+/Hdv+T03+sU+s7aK3Tt31a8bVxihudBfbO5A7vJTpLEv9hRix/zdWDY+Z+K9w07C27+tNOzDCmplFLICfjCzhcn92Dr5q6amGvpvXWzeddEtVtjkOh+zOMoaq0R1Qf8AseJ4xj9+NfPPl+6XO8cn7irrzW09bXfb5IZZqeMpE5iPtgopJIGEHgk6j9qudytNUKq13CroKgfEtNM0b/5VIOutJJJLNJLM7PJI5dnZssxPkkn8ySdJBdfoms9Tc+fbdWwPCsdpo6msnDkgsjRmABcA5PadD5x4B85wDV/IV4ptw7+3Ff6JJo6W53SprIUmADqkkrOoYAkA4YZwT5/HV2egD/fju3/J6b/WKfWdtX6GmmmiGmmmgav70WbBs28t53Sq3Ltn9L2ygpQY5Z3/AJNHOWGEaPH7RivY4J6gA5BJXFHWO2Vt7vVDZrbD79bXVEdNTx9gveR2CqMnwPJHk+NfR70+8cpxhxzT7fkqI6mvmlaruE0eejTsFBC5AJUKqqCfnGcDOBKsTi02232m3xW+1UFLQUcIIip6aFYo0ycnCqAB5JPj89drTTWVNNNNA001V/PnMdh4usbK8kVbuGojJobcGyfOQJJceVjBH9rYIHwSApz17cgqsVv44ttQCzFa669CDgf8DEfPjJy5BAPiM/B1kXXobivNz3Dfa2+XmrkrLhWzNNPM58sxP+QAfAA8AAAYA15+txDTTTRDTTTQNNNNBon1A/7Y/TPxDuyh/Z0Nup3s80c3iVphGsfZQMgpmjl8kg4ZPHk4oC13G4WqsWttdfVUNUoKrNTTNG4BGCAykHyCQdX/AL8/7g/YH/KGX/8A3X6ztpFctVUVFXUPUVU8s80hy8kjlmY/vJ8nXFppohruWW5VtmvNFeLbN7FdQ1EdTTS9Q3SRGDK2GBBwQDggjXT00F8euiz01s5yNbBJM0l2tdPWThyCFdS8AC4AwOsCHznyT5xgBr0fX9/vx2n/AJPQ/wCsVGmkV1PQfcqKh5umpaqb25rjZ6impV6k+5IHilK5AwPoikOTgfTj5IBoetpamhrJ6Ktp5qaqp5GimhmQo8bqcMrKfIIIIIPwdWt6PP8AujNrf+l/6nNqI80/78e9v+UNf/rEmn0RHTTTRDTTTQaD9BFVTU/NFdFPUQxSVNinigR3CmVxNA5VQfvHqjtgfgpPwDqgq2lqaGsnoq2nmpqqnkaKaGZCjxupwysp8ggggg/B1ZXpTuVFavUFtOqr5vZheolplbqWzJNBJFGuACfLuoz8DOTgZOvI9QFtrbVzdvKlr4fZme8VFSq9g2Y5nMsbZBI8o6nHyM4ODkafVQbTTTRDTTTQWN6bbttSx8x2S7bxqJqegpnLQSqgMaVBwsbSk/djGS3YeQQpPjOvoVfN47XstuNfcb9bYYfbaRM1SAyADJ65P1a+V+ro9HWx/wBcOX6auq6VJ7VYU+21QkUMjSeRCpH59/rH/kzqWK+gUDmSFJGQoWUMVPyuR8a/emmsqa8LkO/PtfYV/wByRwLPJa7dPVpExwrtHGWAJ/AEjXu6iPNMKVHD28oZG6q1ircnOMfsHOdBiGX1LcxvTTwfrPCvusxEi2+ANGD/AEVPT4H4E5P79VRdLhX3W4TXG51tRW1k7d5p6iQySSH8yx8nXV01tDTTTRDTTTQNNNNA0000GieSv5D6IeOrbXfyWunvEtVDTTfRLJD2q29xVPkpiWI9gMYkQ/0hnO2tE+r/AP7F7N4m2fX/ALG+Wfbw+30v3vZ7RwRj6xlW+uCUfST93PwQTnbSKaaaaIa5qKlqa6sgoqKnmqaqokWKGGFC7yOxwqqo8kkkAAfOuHUu4W/349lf8oKD/WE0Fq+veqpqjmigigqIZZKaxQRTojhjE5mncKwH3T1dGwfOGB+CNNRj1h/90Zun/wBE/wBTh00ioXxHVU1DyvtCtraiGmpae+0Us00zhEjRZ0LMzHwAACST8an/AK0rbW0PqCvNVVQ+3DcaelqaVuwPuRiBIi2Acj64pBg4P05+CCaY1on1ef7adq8b8op+3mvFnFLcJKX6qOCZAJPbU+Sr95KhSrMT+yI+VbQZ20000Q0000HcstyrbNeaK8W2b2K6hqI6mml6hukiMGVsMCDggHBBGry9bVtopt+WLfVmh7WndNnhqY6zsR9qkQAdujHsmIWpvHVR5/PtqgdaPq6iTk/0brLKsM192BWJGBFCstRJQ9QoOFAaKMRuMt9Qb7GWJJyVKzhpppohpppoGt/+i/Z36scOU1zqaf2q+/SGukJH1ez8QjP5dPrH/lDrCe1LUt93TaLG0rRC410FIXX5X3JFTI/f9WvqrSU8NJSw0tNGsUEKLHGijAVQMAD9wA1Kscuo9+u+0v11GyxuChO4TGZBQCTMmAOxH5duv1dc9uvnGPOu5vG+U+2dp3bcNWpeC20UtU6KQC4RC3UZ8ZOMD9518wafc96g3qu8YqxlvIr/ANIe+PGZi/ckj8ic5HwQSNSTVfVPXg8i2eTcPH+4rDCMy3G11NLGM4+p4mUef7SNOPNz0e89kWjdFB1ENxpVmKBu3tv8PGT+JVgyn96nXvag+S08UtPPJBPG8UsbFHRxhlYHBBH4EHXHqY83pFHzLvNIY/bQX2swuc+fefP+nOodrbJpppoGmmmgaaaaBqXcNba/W/lXbW3XovttPV3CL7XB7vt96ZD3n+rIIxErnwc+PHnGojrRPozo7Zt79buWdxJ0tm3beYYGenX9pNJ5YQyOQomCqsYUHLfaVGR2wyqjvrO3F+nueLnTxy0k1PZ6eG3QyU7ds9V9yQOckd1llkQgYx1wRkHNMa7l6uVbebzW3i5Te/XV1RJU1MvUL3kdizNhQAMkk4AA109A0000Q1cPo1pamo9Q+3pYKeaWOmjq5Z3RCwiQ00qBmI+6OzouT+LAfJGqe1on0h/7Vtq8kcov+wms9nNLb5Kr6aOeZwZPbY+Cz946dQqsD+1A+WXSqp7lyqpq7lfd9bRVENTS1F9rZYZoXDpIjTuVZWHgggggj501F9NENaP2bNHvz0W7k20KWGpuuy6wV9LGhaMxQM5laZmLBHPRq0dR+Cj6e3UnOGrt9GW9o9pcw09urZploNwRi3MBI3RZ2YGByig9j2BjBOOvvMcgZyqqS01KOWNqybI5Iv21nSZY6CsdKczSK7vA31QuxXxlo2Rj4GCcEA+B0NnbW3DvC9x2XbNqqLnXyAsIogAFUfLMxIVF+PqYgeR586I8bUp2Fx5vXfc0se09u1dzEWRJKvWOFGxnqZHKoGwc4JyddSz7Vutbv2k2ZNTSUt0muKW+SJx9UUhkCNn/ABTnP9mti888ipwbtbb2wOPbXTLcaiDrB3j7+zHnqH6D78sj58nOSGJBzqWqx/vzY27NiXKK37sslRa55k7xdyrpIPx6yISjYyMgE4yM/OrE9H+7KKwcqiw3pPfs26Kc2mop5SWgeRyPaLxdWEmTmLyAAJmJIGQbv5rF33J6Pv03yZbobbuWlaKoiUqI3WT3gikqfuM8THsn4ZPgYwMU6TomnNexanjrki67YlEzUsUnu0E0gJM9M/mNu3VQxA+liox3VwPjUL1pq4Qx89+nuK40NFNXcjbLjigrCkDNPX0pLhQHLn3Cygyeez+5HIFUe6O2ZdWBpppoic8ARUEvNmzluU4ggW8U7hif+EVw0a/xcKP46+mmvkvSVE9HVw1dLK0M8EiyRSL8oynII/eCNfTfhrfFHyHx3a9zUzRiaaP26yFD/M1C+JE/MDPkZ+VKn8dZqxnv1w8pwy26Ljmx1eWklL3tGhdHQRuDFH9SjwzDvkfIVCD1bzkfW0fXxspa/aFs3zSU6/aLXMKWtcAAmnlOEJPyesmAB/xp1i7VhW8vQndqm48HvRz49u13eopIMD+gVjmP/SmfV96+d/p85xvPFU0tuajjue3quoE9TSeEljcqFaSN/wCt1Vcq2QeoA65J19AtvXaiv1gt97tzl6O4U0dTAxGCUdQy5H4HB+NSq+avOtDcKDmTd8dzopaOaW81VQkcg8mOSVnjYfmGVlI/t1Ctax/ugOzZVrbHv6BiYnQWqpTH3WBkljb+IMgJP9Vfz1k7WohpppohpppoGmmmg5qKlqa6sgoqKnmqaqokWKGGFC7yOxwqqo8kkkAAfJ1pT1FS03FXCm2+FbY0JuVwjW5X+aNQRKQ+fvGMdw0y4Vsh1SmRWyG15Hpb2vadu2i78279tsx2/Yo1/RQam9w1FUZAokiHYZKN1RSw6d5M9lMRIpTeW4bnu7ddy3Jd5PdrrjUNPJhmKpk+ETsSQijCqMnCqB+GivH01c3K3CUewOIrBuy6Xx4L9cGVJ7TJDn6ny2FYeVKJjsCCC3wR4BpnQNNNNENaJ3V/uf8Aozse3Zfoue+bh+kp4Jv2mKZSjq8TJ9K5WOjOHJP7V/Hj6Ke4n2rJvbkiw7WRJmjr6xEqDDIqOkC/VM6lvGVjV2Hg5xgAnwbF9Ze5Ka68tfq5ahDFZ9sUcVtpoKacNTo4HaToigLGVysTKPP7AA/GAVSWmmmiGuaiqqmhrIK2iqJqaqp5Flhmhco8bqcqysPIIIBBHwdcOmg0H6iqWm5F4323zhZqeFaqWNbZuaGnQAQVKeFkZV7FQTlQ0j56NTDHnVhejImm4J3hXbSo6Wq3elRN1jm+ZGWFTTqf8Dt2x8DPbzqvfSRuex3Gj3Bw5vGeGOy7ojJonk6ApWEKmELIR7jAIyFjhXhUKCzjUGtV639wByhcrfTVFNDcqRlhracn3qWrjIDoSBglSrKwP0uO2D1JYairs9N/Fu/r1y5JypyRRT0csTvMi1cQhmqagp7Yb2gB0VV85IHkLgHyRTvql3jT7x5rutxttR7tFQhKGklRjhhFnsyn8jIzkEfIwddzkP1Hcmb0s0lnqKugs9FMpSdLVC8TTKflWd3ZsfIIUgEEg5Gqf0kE35K5U3tyHS0FJua6+9SUEarFTxJ0RnC9TK4+WkI+STgZPUKCRqEalHHPH+6uQb0ts2xaZatlYe9UMOsFMD/SkkPhfGfHycHAPxrXvF/pm4+s9urKDdE6bkv0tMY6oq5SOjEgOPbQHKt+Tt5+nKhfI03BkjiHflz4335Q7ptsf2j2O0dTStK0aVMLDDRsV/gwyCAyq2DjGrb584xot0bcPOXGi1dXYrv7lbdaGVD79JJ3YTSgHJKBw/cAkIQWUmM/RS/I9hoNr75u+37XeYbzSUNS0MdZF8Pj5B/DsDlTjxkHHjUv4F5creOLlUW640v6Y2hdMx3a0yKHVlYdWkjVvp79fBU/S6jq2MKy0Vfpq/uaOCaKk2q3JnFtz/T20KntUmmjUtLQwY8sGJ7SIjBwwYB4wB27dXZaB0DVsennmm48S1dyT9GteLXcEUvRmqMPtzKfEinqwH0kgjHn6fP0gaqfTQaj3p6rrZuraV125cOOZPs1ypZKZ2F3UlOykB1zBjspww/eBrLmmmmBq++CfUhX8bbNO167bzX2linaSjf7d7BgRvLR49tsjtlh+9j+7VCaaDRnMHqVt3I3H9x2pV7DlpPtPR4albsHMMiMGVseyMjxgjIyCRnWc9NNA0000Q0000DVoenXiOt5X3VLTtVfYrHbfbkulSrD3Qrlukcan+m/RvqI6qAScnCtw8IcM7p5VrJnthht9npJFSruVSrdASRlIwP5yQKe3XIA8dmXsuZpzRydt/bu1W4g4gb2Nuw9ku12jcGW6SEYkAkGOyHGGcYDgBVAiADleR6neS6LdNyoNj7Vh+zbQ2rmjoelUZVq2jAiEuexVkVVxG2S3VmYn6+q/r0ebGot48rR1l0mpzQ2JBXPTvIvaeQHEY6nyUDDsT8fSAfvarTZ+zt07wqpabbFhr7tJCAZfs8RZYwc47N8LnBxk+ceNdW8WvcG1b0aO50Vwst0gHYJPG8MqA5AYZwcHz5HgjUG3b7uLgznurl2jdLgY7rRVEsFvmdxTzOcgF6ZySkgbGQjZJxkp4zrP3MHps3rskTXGyq25rKuWMtLERUQr/xkQySB/WXIwCT1+NUfq8eHfUpvTZKwW29s+5rKgCiKqlP2mFf8CY5JA8fS/bwMAr86Zgo4eRkaa2xdNucGeoS21N4sdfFYdxiNpqiRUWGpTAyWnhz1lUZGXU/kO4+NZF27tis3Lvqm2nt6Ra6esrjS0s4jcIy9iPeYAFlQKC7HB6qCT8asovH0xWaPZPG+7ucrtBCslvo5aSwCqp2dHqGwvuYC5w0jRwh0cYzOGwPIztW1VTXVk9bW1E1TVVEjSzTTOXeR2OWZmPkkkkkn5Or99W+5rHbqLb/Dmzp4ZbLteMGtePoS9YAydXKoB7iguzlThnmYMAyHWfNIGmmmiGmmmg5qKqqaGsgraKompqqnkWWGaFyjxupyrKw8gggEEfB1prmKnp+buB6LmK3UPtbnsP8AIb3TU7StH7KMWbopU/d91Jsg4VJJAzMUGMv6sX0/8nVvF2/ILt2q57NUfsrrQwOB9ojwQrAN4LoT2X4J8r2UO2lVX1NDNU1EdPTxSTTSuEjjjUszsTgAAeSSfw1pjhH0r3W8exeuRXmtNAQHS1xHFVKPke4fiJT/AFRl/JH0EajnO20JuMt42Plbju4OLBfZf0japoqUxLRO6iQQkdQojZHPRCAegdSv0Fm86n5l5j39ynY6m0XBxcUqQKC1UIaOjOfvCROx7qV7dmcnA7EFQPEF1XPfN4qt2twlwXtpdtpQytFcbpNSdBSoDh5VQ/w/aPlnJ8DJDHzvUNyBbuJdjLxZsitnmv8AVx97rcnmL1Ce5j3JZJPkzy/n8quMY+jVk+oLky28U7WkucFFbP10vUKxRJGoJYoMe7I2Azxx9iBn5JA8ZJHz/utwrbrcqm5XKqlqqyqlaWeaVstI7HJJP9upIOqAAMDwNd66Wi6WuGinuNvqaWKvgFTRySxlVniPw6H4YfvGlgtlTer7QWejUtU11THTRDGfrdgo/wBJ1rD1nqINvbF4n21bnraskSQQQQ95fbij9qNVA8/Vlycf1POrooDhrljdPGN+hq7VVzVNqMhastMszCnqA3UMceQkmFXEgGR1APZcqbW3Jxnx/wAx207l4PqKS03lPfkuG2K6YQyuFJPuRJ2YR5LoowfZw6jMZVgax5P4V3zxzt6333ccFCKSsYIwp6kO9NIRkRyD8WwD5Tsvj5+MwSz3S52a5RXKz3Grt1dDn2qmlmaKVMgqerKQRkEg4PwSNUcu5rHdttX6ssV9oJqC5UUntzwSjyp+QcjwQQQQwJBBBBIIOvO1o/avPW1t52in2zzztiG/RrIwivkEKpNAHkjPlYwrIB1PZoSCyoqlGOSenW+nq07vo571wpvu3bkoIo2eSgr5PZrYSBhEP0jzIySdfcWIYC+WGW00Z801KN8ce722RKybp2zcbbGsixCoeLtTu7L3CrMuY2PUE4VjjBHyDiL6IaaaaBpppoGmvR2/Yb5uGseisFmuN2qkjMrw0NK87qgIBYqgJAywGfzI/PVz7f8ATDvFaN7tv29WLZFogkKVM9dVpK6AgBHAVvawzsqfVKpznwfAYqh9X9x1wH+ioKbefNFfSbW2tF+0NFU1PSsrSIxIsXVfKdh3ygPvfQyhFJDCRT8hcJcL+7S8X2H9btzxd0/Tle3eOF/2y5WTA7Y7AEQqiyIw/aEjVD8kb+3TyDfpbvua6TVLGRngpg7CnpA3UFIYySEGFUH8W6gsWOSYLF5b50kulhi2JxpRTbV2NDR/ZTS9FWoqg2C/uMCxUE5BCsS/Zy7N36rSWrI9PvGUfKe9Hsk18gtcFPAaibI7TyoCAREvwTkjJJ8A5wfjUd5M2VeuP94Vm2r5FiaBu0MyjCVERJ6Sp+4gfH4HIPkHVGv3uNy4m9KlgvPGtjprlNNT09XXztG0oUSx95ahlUgtg4X5woxnwus3c7c1XPlagslPcbJbrabchMskP1tNM3glWYdkTAH7PJ8+SWwuPd4E9RF743ty7fulAb5YVYtDF73SalycnoxBBX5PQj5Pgjzm3qn1c7EpYnltOzLy9TI3ZxIIIQx/MsrMSfH5azgxeMZP1Z8/5Nf0jP4ka3LtDlPi31AM2yNz7aakuUsbtSR1XR84GSYJhhlkABOMLkZx2GRrJPMeyZuPORbptWWdqmOldWp52ABlidQyMceM4OD+8HVlESRmQ5RipwRkHHg+DrT3DtPT8I8D1vMVxofd3Pfv5DZKaoaVY/Zdgy91Cj73tPNknDJHGFZS5zBvTFxpRbpuVfvjdU32baG1cVlcXpTKtW0YMhix1KsiquZFwW6sqgfX2WO+oDk6t5Q35Pdu1XBZqf8AZWqhncH7PHgBmIXwHcjs3yR4XswRdUQCtqqmurJ62tqJqmqqJGlmmmcu8jscszMfJJJJJPydcOmmiGmmmgaaaaBpppoL+9MXJ236S21/FvJjfa9oXnCUxqnH2ehkJJYMfvRo7FWDhgI3UPgdmdY5uKx769OPLFLWwShwpZqGtCEU9xpsjujDPg/dDpnKnqQSOjmpNX9wvydt/cW1V4g5fb39uzdUtN2kcCW1yAYjBkOeqDOFc5CAlWBiJCRVRcibwvW+93Vu5r9P7lXUthUX7kMY+7Gg/BVH/WTkknUe1OeaOMdwcXbqaz3hffpJuz2+4RoRFVxg/I+erjIDISSpI8lSrNa3A1BwdtHZCci7yv8AS32+REdLOYwz0s3yFSA+ZWz/AMI37MeMYI7aDtekLhfclRu+1chX6g+wWaj7T0cdSCstU5UhHVMZCAnt2OM4XrkHItnnPmTYXGu4a2ptdupL3vySmWlfByKWMZKrLJ/QGWLe2mC3jOMhtd3gTlC+chpuvfF5SK1bWtoFPQ0ijPXopkmkkkP3m6lPjCgEgDOScKbtvNRuPdN1v9WT79xrJapwT90u5bH8M4/hqej0OQ98bn39fmvO6LnJWz+RDH92KnU/0I0HhR4H7zjJJPnU14s9P2/+RNv/AKeta2y3W52KwTXKZ4/tGCQSgRHJAIxkgD8s4OoFsLbVbvHedp2xb8ie41KQ98Z9tScu+PyVQzfw1qn1f77qePtubb432PcamzyJTpJLJRTGKWGmj+iJAykMOxDE4wT08+Cc2jOXK/Fe8eM6+Kn3LQx/Z5yRT11M/uU8xA8gNgEH/BYKfBOMedQ2iqqmhrIK2iqJqaqp5Flhmhco8bqcqysPIIIBBHwdbM9RM9dR+j+0Um9an7TuOq+xKGm/nffz3bP+EIw6k/j5z86xzZKCW63mhtdP/PVlRHTx+M/U7BR/pOkouHZ/qg5W2/Rmkqa63X+NY444jdKYs8QQEZ7xsjOW8ZaQsSQDnJOZFW81cLbwrJxvnhKGkjkkaqestNQhqppyfPuMiwMwPZySXOSBlSfI5dx+j/elLIxsO5bHc4VBP8pElNKx/IKA6/5WGqC3ftq+7Rv9RYtx22a33Cnx3ikwcg/DKwyGU/mCRpwXl/8ApL3T/wCF2xvsv+PL9r7f+s46df8AA+//AEv6L9UvSX/4z93f+rP/APh6z9RUVZXS+1RUk9TJkDpDGXPn48DXNbLPd7pcjbbZa66urh2/k1PTvJL9P3vpUE+Px8aDQNJY/SPaZWuUu8d0X9aeN3FtlhmQVJ6nCZWniIOcY/aKM4ycZ1w/3zPTntz+XbT4Zq7pXP8AspIb3MGgWM+Sy+5JOO+VUD6AcFvqHwc/3S319rr5aC50VTQ1kJAlgqImjkQkAjKsAR4IPn89e5xxsfcfIG5I7DtmiFRVFfckd26RwxggF3b8AMj8yfgAnxoLe3J6rt7TUclr2hY7Fta2pHFFRLDD781IiBR1UtiIj6SAPaGFOB5AbVM7w3hund9YKvc+4LjdpFkkkjFTOzJCZCC4jT7sYOB9KgDwBjAGrr3B6Sd/W7bslxortZrpXQxmSShpzIGfAz1jZlAZvyDddZ6dZIZmSRCkkbYZXXyCPkEH/wCGkwdsWa7vZWvi2yuNqSYQvWinb2BIR4QyY6hv3Zzq3dxcK2+L092zk/bV8qrzM2JLlCYlRIIyerAKMt2jf6WJYgj6gFA1qviPcO1eTeBIGudvt6W1aQ0V2oljCQwNGo7YVcBFxh1xjqCMfGoRxNt6fizfdx4tvsn6U2Pu5JJbFVS4ZHk6ftKd8eAzR/2BugI+8QJpjGW2L7dNtbgor9Zat6S4UUolhlX8D+RH4gjIIPggkHWzbvR7e9UHDEdxoBTUO7rWCAp+aefH1RMfn2ZMZB84wD5KsNZR5m2RV8eci3TbFR3aGGT3KOVh/PU7+Y2/tx9J/wAJW1++GuQ7txpvam3BbS0sH83W0hfC1MJ+VP5EfIP4ED5GQaIteLbX2e6VVrulJLSV1JK0U8Egw0bqcEHXqcfV+3bXvK2V+7LRNd7NBMGqqOKQKZF/j4YA4PUkdsYyM51qf1F8e2XlvYdNy7x2pqq/7MJKiGJMPWQr4YMv/fo8EY+SAV84XWOR5GRpOjbNv3T6X9v3h+ULRPRxXbq7R0tNHKJBKykN0psBUdgSO2AvknIyTqiaCybs9SPNVzudHAKGkmkR6qpde0VupQOkan47uVXwowWbsfpUMVivC/GO4OUd1LZ7OvsUkPV7hcJEJipIyfk/HZzghUBBYg+QoZlsrmrkza23dkJxFw7UTQ2eKSSO93JFUm5HqgJWYHLhj3Dt1UMFVUPteCHF6jeTtvttW3cPcdN32xZfbSquEbhRcJIwfA6dVdO5MjORiSTDLgKGegdNNUNNNNENNNNA0000DTTTQNNNNBf3C/NW312qvHXMNq/WDbC9Ut9VJCJpbeCPbwfPboiOxV0/aRjKqCCoTwuc+C7tsGj/AFpslbDf9mVUitSV9O/d4YnCmIzdR1w3bqJEJViAT0Lquqe1ZXCHM26eKqyZLYIbhZ6uRXq7bUs3QkEZeMj+bkKjr2wQfHZW6rgqWbZ5kslq9MF444pKCpob7KGiWft3jq0mlzK3YAFGEZK4P4BcH8BRC9uo7Yz+ONab3DxLxtyzR1+5uFdww0t6Mb1c216kLEQ2IyyRqSDEAXI7DvEXYKrIo8Z23NY7ttq/VlivtBNQXKik9ueCUeVPyDkeCCCCGBIIIIJBB1INLehDaFNHNfOSrsqx01vjakpJZPCoeoeaT+CdRn8mbUY42ppudfVNPuCtidrTBUm4Oj5wtNCQsER/xsRgj976sn02Nb9++l27cbWe8Q2y/ItTDOD97rLIXEhX5KMrdCRnHkflr3OO9q0Xpq4f3DuPctdQVd9qjn+TsekrqpEFPGWCs2WLMTgfeP4LnUFNeuHfDbh5Ni2xRzd6Db8ftuAfDVDgNIf34HRf3ENqE+mC0C9c9bUpGUMkNWat8n4EKNID/nKo/jqu6+rqrhcKm4V85nq6qZ555T8u7Elj/EnWifQFZ/tfJ15vLKStutftg/gHmkGP+jG+r5BLOcd77uPqz25tjbO4bjQ08EtBTT0sNSwglaSTu5kjz1f6JADkfA/s1Hf7oLLSNv8A25DGF+1pa2aUgeehlboD/EP/AJdWPdeTfThRcg1+8q2B/wBb7dNLAZfsVQ0kjoDEWQfzROFwGODj8RrKvN2/ajknka4bnkpzTU7hYKOBjlooE8KCf6xJLHHgFiBqQXb/AHPWQLurdkfYAvQwNj8+sjef4dv9OvB9ObPTesavp+hQfpC6xYYecD3SMf5o16P9z7lI5G3BDgYa0ds/2TIP/m1cez+OOIbPzhNuW078+1bteuq5XtTXelciWUSGVPZVBJ9IZjjORjznB0ozD6wIli9Q25eufr+zOc/vpotWd/c86yjS+7vt7oorZqammjb8TGjSBh/Aun+XVf8ArUiMfP8AdnJz7lLSt/Z+xUf9WvO9JW4v1c53sMjv0guJe3TZOMiUfQP/AOwR6vwWb6dt6bps3qdvGz90X+4V6V9RWUjJVVDOvvxszo6gkhcqjAAfgwH4DVWeqrbY2zznuCnjiWOmrpFuEAUYHWUdm8f+U9wfw1OPVFBPx96obdvGljKxVDUl1HX4Zo2CSp/ER5P+PqTev+xRTptTetIFeKaN6GWUf0h/ORef7DLqCAejXkUbR5FSw3OYJZtxdaaQOfpiqP8Agn8/mSUP+MCfu6vZ71Q7J5CfiPfbn9WLnKtdtO5SOQ1E4cFYO5+77cnhG/ojqDlWGMMgkEFWZSPIKnBH9h/DWv7wkfqI9L6VyKlTvDbJPuJjLyyIo7rj8RLHhh+HcD8tLCJR61+OW3Nx9Huy3wiS7bfUtMQMGalP85/mH6x+Q7/nrC+tR8Eepqhs2xKjbvIqVl0ahg6UNRDGJXqo/u+zIGIGQPhifKgg+R9Wd6CzT7q3p+h9m2SoZ7jWOLfb1cSPGhYsFL4Awq/LnAAUscAE6sEx4Z5o3VxdRXWis6U9ZSV0ZKU9VkxwT4AEwA/d4K5HbAz8DXvcQcM3/lGap31ue4U9j2r9qkqLjcpQsDTqOzTNAvURqoIwXOEXJwGKMomG3uJeNuJqOg3NzVuGGqvQjSrh2vTBZSWxIVSRQSZQSgHY9Ig6lWZ1Pmr+b+Zt08q1kKXMQ2+z0kjPSW2mZugJJw8hP85IFPXtgAeeqr2bIS7l3mHbdPs9+NeGrZNYdrSSSm41ZDLNXlmIIBZi/tsoXJc92XqhCKpVqH001Q0000Q0000DTTTQNNNNA0000DTTTQNNNNB3LPdLnZrlFcrPcau3V0OfaqaWZopUyCp6spBGQSDg/BI1oPavPW1t52in2zzztiG/RrIwivkEKpNAHkjPlYwrIB1PZoSCyoqlGOSc4aaK0Xc+BVriu5+BN/U241p1imFItekNxpPcChPrUqFY/tWIcQlQvXDNnVL7/k39+kIabf026PtyQ96eO/PO0gjJI7IsxyFJUjIxkqfy15Fnulzs1yiuVnuNXbq6HPtVNLM0UqZBU9WUgjIJBwfgkavfb/qm3JJaHsvIO1bFvS2vGRIk8SwPM/uB0Mg6tEwXGABGPIU5yDmDPgzjyANbC9E0MW2uGt672nRUHvSMXP4pTQd8/wCV2H8NQb9X/TNyB+z27uO78d3N/wBjBBdQXpT1+tpXZ3ZR2UsgBnTyo+k/0+vX+mLesdrq7vx5uyxbqtE8YippKCsEMtWmQkigeYcK3cEGU5Cn8fp0ooCSV6iRp5H9x5CXZv6xPknX51Obxw/ylarlLQVWwNxSTRY7NS0L1MRyAR1kiDI3g+cE4OQfII1DK2lqaGsnoq2nmpqqnkaKaGZCjxupwysp8ggggg/B1UaC9AkqpzBc4iDl7HLj+E0OvztsSUvrxfseudx1flD8h45cZ/ztVtwTyRLxbvl9ypZxd1kopKR6c1XsffZG7duj/HT4x+Pzrmfk1152/vo01kWMm4fbTb2quw8rgr7nT8fPnr+Opipl65Y1TnaRuihpLVTMSB5YfWAT/kI/hqkbdWz265UtfSuFqaaVJ4SfwdGDA/wIGppzlyJJyfvgbnltKWoijjpRAs5l8Iznt26r/X/L8NQmkpKmvrIKKignqKqeRYoIYELySOx6qqqPLEkgAYOTjVg3Hzjx+3qB2DtLdWzK+2xVSRtIrVTsqmKUL3QsqsQyOgGCP62o76sZKXavpy2tsS83GCu3An2RE6ny3sRlZJgD56/0cnGe39uqR2FtP1BW6qFn2naN9WVapmZk6T0NOzBclmd+kathQASQT4A8kal6emzf1xUbp5R3paNv0rkmurLrcDVVNP8AKR9mJEbdm6Aftvhx+P06yM8A5HwRqZcYXjkihmult45lvpnr6YfbYbTTtLKYlYYf6FLJgtjuuCO2M+dWv+r/AKZuP/2e4tx3fkS5p+xngtQKUo7fWsqMjqp6qFQgTv5Y/SP6HDuD1TbkjtCWXj7ati2XbUjAjSCJZ3hf3C7mMdViUNnBBjPksc5IxRz7b9N8dltL7p5q3ZS7UtYLFqWKoSSqlcLIeof6k7noHVIxKzjsMK2uXdXPW1tmWio2zwNtiGwxtIolvk8KvNOEkkPhZAzOD2HVpiSquyhFOCM+Xi6XO83KW5Xi41dxrpse7U1UzSyvgBR2ZiScAADJ+ABrp6uDuXi6XO83KW5Xi41dxrpse7U1UzSyvgBR2ZiScAADJ+ABrp6aaIaaaaBpppoGmmmgaaaaBpppoGmmmgaaaaBpppoGmmmgaaaaBruWe6XOzXKK5We41duroc+1U0szRSpkFT1ZSCMgkHB+CRppoLEs/qB5itVtioKXe9XJDFnq1VTwVMpyST2klRnbyfGScDAHgAamdF6ueTqejggltu16uSONUeeajmDykDBdgkqrk/J6qBk+AB4000xXN/sj9tXT+X7w4P2jfb5L/wBtV+I097HhPEkMjDCBV8ufu+MDAD/ZAca//tz2j/nU/wD+Lpppg4av1DbQpolqdtcD7MtV4gkSWkrJY4pRA6sG7dUhjbPg4IdcHB84wVb6ueTqijngitu16SSSNkSeGjmLxEjAdQ8rLkfI7KRkeQR4000wQy8eoHmK622Wgqt71ccMuOzUtPBTSjBBHWSJFdfI84IyMg+CRqu7xdLneblLcrxcau4102PdqaqZpZXwAo7MxJOAABk/AA000R09NNNA0000DTTTQNNNNA0000DTTTQNNNNB/9k=";
-    document.querySelectorAll('img.brand-logo').forEach(function(img) {
-      img.src = LOGO_DATA_URI;
-    });
+    const LOGO_DARK_DATA_URI = "data:image/png;base64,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";
+    const LOGO_LIGHT_DATA_URI = "data:image/png;base64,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";
+
+    function applyBrandLogo() {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      const uri = isLight ? LOGO_LIGHT_DATA_URI : LOGO_DARK_DATA_URI;
+      document.querySelectorAll('img.brand-logo').forEach(function(img) {
+        img.src = uri;
+      });
+    }
+
+    // Exposed so the theme-toggle handler (wired up in a separate script
+    // above) can re-apply the correct logo whenever the theme flips,
+    // without those two scripts needing to know about each other's
+    // internals beyond this one function.
+    window.__applyBrandLogo = applyBrandLogo;
+    applyBrandLogo();
   })();
+</script>
+
+<!-- ============================================================
+     SETTINGS PERSISTENCE — remembers, per trainer: which scale/
+     chord/interval/progression types and keys are selected, every
+     option toggle/select/radio, and (where applicable) which
+     mode tab (Practice vs Auto-Cycle) was active. It deliberately
+     does NOT remember the current card/random prompt — reopening
+     the app always starts a fresh round, just with your last
+     settings already dialed in.
+
+     This is intentionally DOM-driven rather than reaching into
+     each trainer's internal closures: it reads/writes the same
+     checkboxes, selects, radios, and buttons a person would
+     touch, and "restores" a value the same way a person would
+     set it (checking a box, clicking a button, dispatching the
+     same change/click events those elements already listen for).
+     That means it needs no knowledge of, and makes no changes to,
+     any trainer's own state variables or business logic — each
+     trainer's own existing listeners do all the real work of
+     reacting to the restored values (rebuilding its deck, etc.).
+============================================================= -->
+<script>
+(function () {
+  "use strict";
+
+  function storageAvailable() {
+    try {
+      var t = "__jt_storage_test__";
+      localStorage.setItem(t, "1");
+      localStorage.removeItem(t);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+  if (!storageAvailable()) return; // private browsing / disabled storage — settings just won't persist
+
+  function setupTrainerPersistence(rootId, storageKey, opts) {
+    var root = document.getElementById(rootId);
+    if (!root) return;
+    opts = opts || {};
+    var valueGrids = opts.valueGrids || [];               // container selectors of value-keyed checkbox grids
+    var activeButtonGrids = opts.activeButtonGrids || [];  // [{selector, itemSelector}] for .active-class button grids
+    var modeTabsSelector = opts.modeTabsSelector || null;  // container selector holding .mode-tab[data-mode] buttons
+
+    var restoring = false; // guards against re-saving mid-restore
+
+    function snapshot() {
+      if (restoring) return;
+      var data = {};
+
+      root.querySelectorAll("input[id], select[id]").forEach(function (el) {
+        if (el.type === "radio") return; // radios handled by name below
+        data["#" + el.id] = el.type === "checkbox" ? el.checked : el.value;
+      });
+
+      var radioNames = [];
+      root.querySelectorAll('input[type="radio"][name]').forEach(function (r) {
+        if (radioNames.indexOf(r.name) === -1) radioNames.push(r.name);
+      });
+      radioNames.forEach(function (name) {
+        var checked = root.querySelector('input[type="radio"][name="' + name + '"]:checked');
+        if (checked) data["radio:" + name] = checked.value;
+      });
+
+      valueGrids.forEach(function (sel) {
+        var container = root.querySelector(sel);
+        if (!container) return;
+        var values = [];
+        container.querySelectorAll('input[type="checkbox"]').forEach(function (cb) {
+          if (cb.checked) values.push(cb.value || cb.id);
+        });
+        data["grid:" + sel] = values;
+      });
+
+      activeButtonGrids.forEach(function (cfg) {
+        var container = root.querySelector(cfg.selector);
+        if (!container) return;
+        var values = [];
+        container.querySelectorAll(cfg.itemSelector).forEach(function (btn) {
+          if (btn.classList.contains("active")) {
+            values.push(btn.dataset.idx !== undefined ? btn.dataset.idx : btn.textContent.trim());
+          }
+        });
+        data["activegrid:" + cfg.selector] = values;
+      });
+
+      if (modeTabsSelector) {
+        var activeTab = root.querySelector(modeTabsSelector + " .mode-tab.active");
+        if (activeTab && activeTab.dataset.mode) data.mode = activeTab.dataset.mode;
+      }
+
+      try { localStorage.setItem(storageKey, JSON.stringify(data)); } catch (e) { /* ignore */ }
+    }
+
+    function fireChange(el) {
+      el.dispatchEvent(new Event("input", { bubbles: true }));
+      el.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+
+    function restore() {
+      var raw;
+      try { raw = localStorage.getItem(storageKey); } catch (e) { return; }
+      if (!raw) return;
+      var data;
+      try { data = JSON.parse(raw); } catch (e) { return; }
+      if (!data || typeof data !== "object") return;
+
+      restoring = true;
+      try {
+        Object.keys(data).forEach(function (key) {
+          if (key.indexOf("#") === 0) {
+            var el = root.querySelector(key);
+            if (!el) return;
+            if (el.type === "checkbox") {
+              if (el.checked !== !!data[key]) { el.checked = !!data[key]; fireChange(el); }
+            } else if (el.value !== data[key]) {
+              el.value = data[key];
+              fireChange(el);
+            }
+          } else if (key.indexOf("radio:") === 0) {
+            var name = key.slice(6);
+            var val = data[key];
+            var radio = root.querySelector('input[type="radio"][name="' + name + '"][value="' + String(val).replace(/"/g, '\\"') + '"]');
+            if (radio && !radio.checked) { radio.checked = true; fireChange(radio); }
+          } else if (key.indexOf("grid:") === 0) {
+            var gsel = key.slice(5);
+            var container = root.querySelector(gsel);
+            if (!container) return;
+            var wanted = {};
+            (data[key] || []).forEach(function (v) { wanted[v] = true; });
+            container.querySelectorAll('input[type="checkbox"]').forEach(function (cb) {
+              var v = cb.value || cb.id;
+              var shouldBeChecked = !!wanted[v];
+              if (cb.checked !== shouldBeChecked) { cb.checked = shouldBeChecked; fireChange(cb); }
+            });
+          } else if (key.indexOf("activegrid:") === 0) {
+            var asel = key.slice(11);
+            var cfg = null;
+            for (var i = 0; i < activeButtonGrids.length; i++) {
+              if (activeButtonGrids[i].selector === asel) { cfg = activeButtonGrids[i]; break; }
+            }
+            if (!cfg) return;
+            var acontainer = root.querySelector(asel);
+            if (!acontainer) return;
+            var awanted = {};
+            (data[key] || []).forEach(function (v) { awanted[v] = true; });
+            acontainer.querySelectorAll(cfg.itemSelector).forEach(function (btn) {
+              var v = btn.dataset.idx !== undefined ? btn.dataset.idx : btn.textContent.trim();
+              var shouldBeActive = !!awanted[v];
+              if (btn.classList.contains("active") !== shouldBeActive) btn.click();
+            });
+          } else if (key === "mode" && modeTabsSelector) {
+            var targetTab = root.querySelector(modeTabsSelector + ' .mode-tab[data-mode="' + data[key] + '"]');
+            if (targetTab && !targetTab.classList.contains("active")) targetTab.click();
+          }
+        });
+      } finally {
+        restoring = false;
+      }
+    }
+
+    // Any change or relevant click anywhere in this trainer re-snapshots
+    // the whole options/keys state. Debounced slightly since a "select
+    // all keys" or "deselect all types" action can fire many change
+    // events in a single tick.
+    var saveTimer = null;
+    function scheduleSave() {
+      if (restoring) return;
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(snapshot, 150);
+    }
+    root.addEventListener("change", scheduleSave);
+    root.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t || !t.classList) return;
+      if (t.classList.contains("key-toggle") || t.classList.contains("mode-tab")) scheduleSave();
+    });
+
+    restore();
+  }
+
+  setupTrainerPersistence("scaleTrainerApp", "jt-scale-settings", {
+    activeButtonGrids: [{ selector: "#keyGrid", itemSelector: ".key-toggle" }],
+    modeTabsSelector: "#modeTabs"
+  });
+
+  setupTrainerPersistence("chordTrainerApp", "jt-chord-settings", {
+    valueGrids: ["#type-list", "#key-list"],
+    modeTabsSelector: "#chordModeTabs"
+  });
+
+  setupTrainerPersistence("intervalTrainerApp", "jt-interval-settings", {
+    valueGrids: ["#interval-list", "#it-key-list"]
+  });
+
+  setupTrainerPersistence("twoFiveOneApp", "jt-tfi-settings", {
+    valueGrids: ["#tfi-key-grid"]
+  });
+})();
 </script>
 
 <!-- PWA: register service worker (relative path so it works both at
@@ -10110,6 +12031,8 @@ const SaxSynth = (() => {
      Taps on anything actually interactive (buttons, links, form
      controls, labels, <details>/<summary>) are left alone so they
      keep doing their own thing instead of also triggering Space.
+     Charts is a static reference viewer with no Space shortcut of
+     its own, so it's intentionally left out of this list.
 ============================================================= -->
 <script>
   (function () {
