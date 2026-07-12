@@ -1,7 +1,7 @@
 {
-  "name": "Practice Trainer",
-  "short_name": "Practice Trainer",
-  "description": "Scale, arpeggio, interval and ii-V-I ear-training drills for saxophone practice.",
+  "name": "The Shed",
+  "short_name": "The Shed",
+  "description": "Scale, arpeggio, interval and ii-V-I ear-training drills, plus chord-chart reference, for saxophone practice.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
