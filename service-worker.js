@@ -1,5 +1,5 @@
 /*
-  Practice Trainer — service worker
+  The Shed — service worker
   ----------------------------------
   Minimal cache-first strategy so the app installs as a PWA and keeps
   working offline once it's been opened at least once. Bump CACHE_NAME
@@ -7,14 +7,12 @@
   clients pick up the new version instead of serving a stale cache.
 */
 
-const CACHE_NAME = 'practice-trainer-v4';
+const CACHE_NAME = 'the-shed-v1';
 
 // Everything needed to load and use the app with no network.
 // Paths are relative so this works both at the repo root and under a
-// GitHub Pages project subpath (e.g. username.github.io/repo/). All
-// icon files live flat at the repo root, right next to index.html,
-// so there's no separate subfolder that can get left out of an
-// upload.
+// GitHub Pages project subpath (e.g. username.github.io/repo/). Icon
+// files live flat at the repo root, right next to index.html.
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -23,9 +21,6 @@ const CORE_ASSETS = [
   './icon-512.png',
   './icon-maskable-192.png',
   './icon-maskable-512.png',
-  './apple-touch-icon.png',
-  './favicon-32.png',
-  './favicon-16.png',
   'https://cdn.jsdelivr.net/npm/vexflow@4.2.2/build/cjs/vexflow.js'
 ];
 
@@ -61,7 +56,6 @@ self.addEventListener('fetch', (event) => {
 
       return fetch(event.request)
         .then((response) => {
-          // Only cache successful, basic/CORS-ok responses.
           if (!response || response.status !== 200) return response;
           const responseClone = response.clone();
           caches.open(CACHE_NAME).then((cache) => {
